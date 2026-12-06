@@ -1,12 +1,16 @@
 """Imports the valley's trees, shrubs and rocks (CC0 Poly Haven models; the trees reduced for games) and places them
-where dev/terrain/gen_terrain.py put them, as instances of one Foliage component under a "Vegetation" root.
+where dev/terrain/gen_terrain.py put them, as painted plants of the Valley terrain's own Foliage component: the one
+whose placement rules grow the grass and the forest (placement_rules.py), so each type is drawn once. Running it again
+first removes the painted plants of its types, and an older build's "Vegetation" root.
 
     python vegetation.py <drive_downloads_dir> [--no-import] [--subset] [--entities]
 
 <drive_downloads_dir> holds trees_out (the reduced trees and shrubs) and polyhaven/models (the rocks).
 --subset places the 2600 trees, 1500 shrubs and 600 rocks the valley placed as entities before it had foliage;
-by default every plant the generator made is placed (6307 trees, 3000 shrubs, 900 rocks).
---entities places the subset as one Model entity each, as the valley did before (for comparisons).
+by default every plant the generator made is placed (5231 trees, 2931 shrubs, 900 rocks, less the rocks that find no
+place on their ground).
+--entities places the subset as one Model entity each under a "Vegetation" root, as the valley did before (for
+comparisons), and paints none.
 """
 import json
 import math
@@ -19,6 +23,10 @@ import numpy as np
 import lib
 
 FOLDER = 'app:/data/Vegetation'
+# The terrain whose Foliage component takes the plants.
+TERRAIN = 'Valley'
+# The root the --entities plants go under.
+ENTITIES_ROOT = 'Vegetation'
 TREES = ['fir_tree_01_a', 'fir_tree_01_b', 'fir_tree_01_c', 'pine_tree_01_a', 'pine_tree_01_b', 'pine_tree_01_c']
 SHRUBS = ['shrub_01_a', 'shrub_01_c', 'shrub_01_e', 'shrub_01_g']
 ROCKS = [('boulder_01', 'boulder_01_2k.gltf'), ('rock_07', 'rock_07_2k.gltf'), ('rock_moss_set_01', 'rock_moss_set_01_2k.gltf')]
@@ -42,8 +50,12 @@ ROCK_TIP = 8.0
 # larger would bridge the gullies and ridges under it.
 ROCK_MAX_SCALE = {'rock_moss_set_01': 1.2}
 SEED = 11
-# Instances sent per foliage_paint call.
+# Instances sent per foliage_paint call, and plant ids per foliage_erase call.
 BATCH = 2000
+# The most plants foliage_query returns, and the bit the ids of the plants placement rules grow carry (the engine's
+# FOLIAGE_GENERATED_ID_BIT): painted plants have ids below it.
+QUERY_LIMIT = 5000
+GENERATED_ID_BIT = 0x80000000
 
 
 def model_key(folder, file_name):
@@ -247,20 +259,87 @@ def make_types(items):
     return palette, seen
 
 
-def place_foliage(root, items):
-    """The plants as instances of one Foliage component under the root."""
+def find_terrain():
+    """The Valley terrain's entity, with a Foliage component (added when it has none)."""
+    found = [e for e in lib.call('scene_find_entities', {'component': 'Terrain'}).get('entities', []) if e['name'] == TERRAIN]
+    if not found:
+        raise SystemExit('No terrain called %s: run terrain.py first.' % TERRAIN)
+    terrain = found[0]['id']
+    try:
+        lib.call('scene_add_components_batch', {'items': [{'entity_id': terrain, 'component': 'Foliage'}]})
+    except RuntimeError as error:
+        if 'already has' not in str(error):
+            raise
+    return terrain
+
+
+def get_palette(terrain):
+    """The keys of the Foliage Types in the terrain's palette, in palette order."""
+    result = lib.call('scene_get_component_properties_batch', {'items': [{'entity_id': terrain, 'component': 'Foliage'}]})
+    return result['results'][0]['properties']['types']
+
+
+def add_to_palette(terrain, keys):
+    """The palette index of each of @p keys, appending the ones the terrain's palette lacks."""
+    palette = get_palette(terrain)
+    missing = [key for key in keys if key not in palette]
+    if missing:
+        lib.set_properties([{'entity_id': terrain, 'component': 'Foliage', 'properties': {'types': palette + missing}}])
+        palette = get_palette(terrain)
+    return [palette.index(key) for key in keys]
+
+
+def find_painted(terrain, types):
+    """The ids of the painted plants of palette entries @p types in the terrain's store, read in squares small enough
+    that a query returns all of each."""
+    size = lib.terrain_info()['size_m']
+    found = set()
+
+    def gather(x, z, side):
+        items = lib.call('foliage_query', {'entity_id': terrain, 'center': [x, 0.0, z], 'radius': side * 0.75,
+                                           'limit': QUERY_LIMIT, 'shape': 'column'}, quiet=True)['instances']
+        if len(items) >= QUERY_LIMIT:
+            for dx in (-0.25, 0.25):
+                for dz in (-0.25, 0.25):
+                    gather(x + dx * side, z + dz * side, side * 0.5)
+            return
+        found.update(item['id'] for item in items if item['type'] in types and item['id'] < GENERATED_ID_BIT)
+
+    side = 256.0
+    steps = int(math.ceil(size / side))
+    for i in range(steps):
+        for j in range(steps):
+            gather((i + 0.5) * side, (j + 0.5) * side, side)
+    return sorted(found)
+
+
+def remove_painted(terrain, keys):
+    """Removes the painted plants of the Foliage Types @p keys from the terrain's store; the plants its placement
+    rules grow stay. Returns how many were removed."""
+    palette = get_palette(terrain)
+    types = {palette.index(key) for key in keys if key in palette}
+    ids = find_painted(terrain, types) if types else []
+    for start in range(0, len(ids), BATCH):
+        lib.call('foliage_erase', {'entity_id': terrain, 'ids': ids[start:start + BATCH]})
+    return len(ids)
+
+
+def place_foliage(terrain, items):
+    """The plants as painted instances of the terrain's Foliage component. Returns how many were placed."""
     palette, index_of = make_types(items)
-    foliage = lib.call('scene_create_batch', {'items': [{'kind': 'empty', 'name': 'Foliage', 'parent_id': root}]})['created'][0]['id']
-    lib.call('scene_add_components_batch', {'items': [{'entity_id': foliage, 'component': 'Foliage'}]})
-    lib.call('scene_set_component_properties_batch', {'items': [{'entity_id': foliage, 'component': 'Foliage',
-                                                                 'properties': {'types': palette}}]})
-    instances = [{'type': index_of[item['model']], 'position': item['position'], 'scale': item['scale'],
-                  'up': item['up'], 'yaw_degrees': item['yaw']} if 'up' in item else
-                 {'type': index_of[item['model']], 'position': item['position'], 'scale': item['scale'],
-                  'rotation_euler': item['rotation_euler']} for item in items]
+    indices = add_to_palette(terrain, palette)
+    print('removed %d painted plants a run before had placed' % remove_painted(terrain, palette))
+    instances = []
+    for item in items:
+        instance = {'type': indices[index_of[item['model']]], 'position': item['position'], 'scale': item['scale']}
+        if 'up' in item:
+            instance.update({'up': item['up'], 'yaw_degrees': item['yaw']})
+        else:
+            instance['rotation_euler'] = item['rotation_euler']
+        instances.append(instance)
     placed = 0
     for start in range(0, len(instances), BATCH):
-        placed += lib.call('foliage_paint', {'entity_id': foliage, 'instances': instances[start:start + BATCH]})['placed']
+        placed += lib.call('foliage_paint', {'entity_id': terrain, 'instances': instances[start:start + BATCH]})['placed']
     return placed
 
 
@@ -282,11 +361,15 @@ def main():
     tint_needles()
     entities = '--entities' in sys.argv
     items = placements(full=not entities and '--subset' not in sys.argv)
-    root = lib.make_root('Vegetation')
+    terrain = find_terrain()
     if entities:
+        keys = ['%s/%s/%s.foliage' % (FOLDER, name, name) for name in TREES + SHRUBS + [folder for folder, _ in ROCKS]]
+        print('removed %d painted plants' % remove_painted(terrain, keys))
+        root = lib.make_root(ENTITIES_ROOT)
         print('placed %d plants and rocks as entities' % place_entities(root, items))
     else:
-        print('placed %d plants and rocks as foliage' % place_foliage(root, items))
+        lib.delete_named(ENTITIES_ROOT)
+        print('placed %d plants and rocks as foliage' % place_foliage(terrain, items))
 
 
 if __name__ == '__main__':
