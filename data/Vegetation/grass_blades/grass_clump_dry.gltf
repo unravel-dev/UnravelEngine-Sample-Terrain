@@ -1,0 +1,137 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "make_grass.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "grass_clump_dry",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "name": "grass_clump_dry",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "grass_blades",
+   "doubleSided": true,
+   "alphaMode": "OPAQUE",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.7
+   }
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 33071,
+   "wrapT": 33071
+  }
+ ],
+ "images": [
+  {
+   "uri": "grass_blades_color.png"
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "grass_clump_dry.bin",
+   "byteLength": 20460
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 5940,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 5940,
+   "byteLength": 5940,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 11880,
+   "byteLength": 3960,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 15840,
+   "byteLength": 4620,
+   "target": 34963
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 495,
+   "type": "VEC3",
+   "min": [
+    -0.4377373482280402,
+    0.0,
+    -0.5181694671682251
+   ],
+   "max": [
+    0.5007536652788992,
+    0.4726200236180433,
+    0.5704298441414066
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 495,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 495,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 1155,
+   "type": "SCALAR"
+  }
+ ]
+}

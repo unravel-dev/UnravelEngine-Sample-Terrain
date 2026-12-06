@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "type": ".png",
+  "uid": "7fe0236d-bb6d-df46-81f6-e0b25e182c94",
+  "importer": {
+   "polymorphic_id": 2147483649,
+   "polymorphic_name": "texture_importer_meta",
+   "ptr_wrapper": {
+    "id": 2147483649,
+    "data": {
+     "base_type": {},
+     "type": 0,
+     "colorspace": 1,
+     "generate_mipmaps": true,
+     "normal_y": 0,
+     "quality": {
+      "max_size": 0,
+      "compression": 0
+     },
+     "platforms": {
+      "desktop": {
+       "is_overridden": false,
+       "quality": {
+        "max_size": 0,
+        "compression": 0
+       }
+      },
+      "android": {
+       "is_overridden": false,
+       "quality": {
+        "max_size": 0,
+        "compression": 0
+       }
+      }
+     },
+     "keep_alpha_coverage": true,
+     "alpha_cutoff": 0.5
+    }
+   }
+  },
+  "header": {
+   "polymorphic_id": 0
+  },
+  "generated": {
+   "source_uid": "c74e79d5-ed1e-2540-bad0-ff303981188d",
+   "fingerprint": "37a0409656b223db7d43fd7b2a9a2e50"
+  }
+ }
+}

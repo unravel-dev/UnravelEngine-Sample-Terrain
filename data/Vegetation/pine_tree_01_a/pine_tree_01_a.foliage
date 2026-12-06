@@ -1,0 +1,57 @@
+{
+ "foliage_type": {
+  "mesh": {
+   "uid": "3222441e-62c7-7644-800e-6c088d24600e"
+  },
+  "materials": [],
+  "lod_screen_sizes": [],
+  "cull_screen_size": 0.0024999999441206457,
+  "fade_width": 0.15000000596046449,
+  "max_distance": 0.0,
+  "casts_shadows": true,
+  "shadow_distance": 0.0,
+  "scale_range": {
+   "x": 0.800000011920929,
+   "y": 1.2000000476837159
+  },
+  "random_yaw": true,
+  "align_to_normal": 0.0,
+  "sink": 0.0,
+  "base_radius": 0.0,
+  "min_spacing": 2.0,
+  "density": 4.0,
+  "max_slope": 45.0,
+  "use_impostor": true,
+  "impostor_screen_size": 0.05000000074505806,
+  "far_impostor_screen_size": 0.019999999552965165,
+  "impostor_frames": 8,
+  "impostor_upper_half": true,
+  "impostor_frame_size": 128,
+  "impostor_color": {
+   "uid": "7fe0236d-bb6d-df46-81f6-e0b25e182c94"
+  },
+  "impostor_normal": {
+   "uid": "713349a2-52af-0c41-9494-eddadf88b22e"
+  },
+  "impostor_subsurface": {
+   "uid": "709cadb3-1a41-a54e-acb6-17b93c7dac60"
+  },
+  "impostor_source": 8625168923330282803,
+  "wind_bend": 0.11999999731779099,
+  "wind_flutter": 0.3499999940395355,
+  "wind_distance": 150.0,
+  "thinning_screen_size": 0.0,
+  "thinning_keep": 0.25,
+  "ground_blend": 0.0,
+  "base_shade": 0.0,
+  "canopy_occlusion": 0.6000000238418579,
+  "far_canopy": true,
+  "impostor_far_colour": {
+   "x": 0.025984207168221475,
+   "y": 0.024219226092100145,
+   "z": 0.013271454721689225,
+   "w": 1.0
+  },
+  "collision": 1
+ }
+}

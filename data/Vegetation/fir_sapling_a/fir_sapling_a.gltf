@@ -1,0 +1,287 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "trees_tools light tree builder"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "fir_sapling_a",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0,
+     "mode": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1,
+     "mode": 4
+    }
+   ],
+   "name": "fir_sapling_a"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "fir_sapling_branches",
+   "normalTexture": {
+    "index": 2
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   }
+  },
+  {
+   "doubleSided": true,
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularColorFactor": [
+      0.05309009571385226,
+      0.05309009571385226,
+      0.05309009571385226
+     ]
+    },
+    "KHR_materials_ior": {
+     "ior": 1.4500000476837158
+    }
+   },
+   "name": "fir_sapling_twigs",
+   "normalTexture": {
+    "index": 5
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 3
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 4
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  },
+  {
+   "source": 1,
+   "sampler": 0
+  },
+  {
+   "source": 2,
+   "sampler": 0
+  },
+  {
+   "source": 3,
+   "sampler": 0
+  },
+  {
+   "source": 4,
+   "sampler": 0
+  },
+  {
+   "source": 5,
+   "sampler": 0
+  }
+ ],
+ "images": [
+  {
+   "name": "fir_sapling_branches_diff",
+   "uri": "textures/fir_sapling_branches_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "fir_sapling_branches_rough",
+   "uri": "textures/fir_sapling_branches_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "fir_sapling_branches_nor_gl",
+   "uri": "textures/fir_sapling_branches_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "fir_sapling_twigs_diff",
+   "uri": "textures/fir_sapling_twigs_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "fir_sapling_twigs_rough",
+   "uri": "textures/fir_sapling_twigs_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "fir_sapling_twigs_nor_gl",
+   "uri": "textures/fir_sapling_twigs_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 388,
+   "type": "VEC3",
+   "min": [
+    -0.14820818603038788,
+    0.0,
+    -0.2798267602920532
+   ],
+   "max": [
+    0.3800498843193054,
+    1.1159404516220093,
+    0.2798267602920532
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 388,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 388,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 1638,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 16559,
+   "type": "VEC3",
+   "min": [
+    -0.3075868785381317,
+    0.030323587357997894,
+    -0.4184868633747101
+   ],
+   "max": [
+    0.5542548298835754,
+    1.2950680255889893,
+    0.41102561354637146
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 16559,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 16559,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 27561,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 4656,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4656,
+   "byteLength": 4656,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 9312,
+   "byteLength": 3104,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 12416,
+   "byteLength": 3276,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 15692,
+   "byteLength": 198708,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 214400,
+   "byteLength": 198708,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 413108,
+   "byteLength": 132472,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 545580,
+   "byteLength": 55122,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "fir_sapling_a.bin",
+   "byteLength": 600702
+  }
+ ],
+ "extensionsUsed": [
+  "KHR_materials_ior",
+  "KHR_materials_specular"
+ ]
+}

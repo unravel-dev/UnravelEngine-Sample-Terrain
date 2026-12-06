@@ -1,0 +1,66 @@
+{
+ "material": {
+  "polymorphic_id": 2147483649,
+  "polymorphic_name": "graph_material",
+  "ptr_wrapper": {
+   "id": 2147483649,
+   "data": {
+    "base_type": {
+     "cull_type": 2
+    },
+    "graph": {
+     "version": 1,
+     "nodes": [
+      {
+       "id": "output",
+       "type": "surface_output",
+       "position": {
+        "x": -310.0,
+        "y": 0.0
+       },
+       "inputs": [
+        {
+         "pin": "material_attributes",
+         "link": "layers",
+         "value": [
+          0.0
+         ]
+        }
+       ],
+       "settings": []
+      },
+      {
+       "id": "layers",
+       "type": "terrain_layers",
+       "position": {
+        "x": -1015.0001220703125,
+        "y": -8.470003128051758
+       },
+       "inputs": [],
+       "settings": []
+      },
+      {
+       "id": "break_material_attributes",
+       "type": "break_material_attributes",
+       "position": {
+        "x": -651.9393310546875,
+        "y": -271.6122131347656
+       },
+       "inputs": [
+        {
+         "pin": "attributes",
+         "link": "layers.attributes",
+         "value": [
+          0.0
+         ]
+        }
+       ],
+       "settings": []
+      }
+     ],
+     "comments": []
+    }
+   }
+  }
+ }
+}

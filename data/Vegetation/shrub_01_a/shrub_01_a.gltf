@@ -1,0 +1,160 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "trees_tools light tree builder"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "shrub_01_a",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0,
+     "mode": 4
+    }
+   ],
+   "name": "shrub_01_a"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "shrub_01",
+   "normalTexture": {
+    "index": 2
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  },
+  {
+   "source": 1,
+   "sampler": 0
+  },
+  {
+   "source": 2,
+   "sampler": 0
+  }
+ ],
+ "images": [
+  {
+   "name": "shrub_01_diff",
+   "uri": "textures/shrub_01_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "shrub_01_rough",
+   "uri": "textures/shrub_01_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "shrub_01_nor_gl",
+   "uri": "textures/shrub_01_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 4031,
+   "type": "VEC3",
+   "min": [
+    -0.08796525001525879,
+    0.0,
+    -0.08742677420377731
+   ],
+   "max": [
+    0.08823609352111816,
+    0.3460130989551544,
+    0.08742865175008774
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 4031,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 4031,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 11874,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 48372,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 48372,
+   "byteLength": 48372,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 96744,
+   "byteLength": 32248,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 128992,
+   "byteLength": 23748,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "shrub_01_a.bin",
+   "byteLength": 152740
+  }
+ ]
+}

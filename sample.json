@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "title": "Highland Valley",
+  "topic": "Terrain",
+  "description": "A glacial valley two kilometres long between granite ridges, with a lake, a branching stream bed, a forest belt and snow on the high ground, ringed by an eight-kilometre range out to the horizon. Two terrains shaped by a heightmap carved by water and rockfall erosion and painted with nine layers, lit by the sun and global illumination. Tour it, fly over it, walk on it, pass the day, or run the benchmark flight.",
+  "tags": [
+    "Terrain",
+    "Landscape",
+    "Benchmark"
+  ],
+  "icon": "terrain",
+  "order": 90,
+  "added": "2026-11-29",
+  "thumbnail": "thumbnail.jpg"
+}

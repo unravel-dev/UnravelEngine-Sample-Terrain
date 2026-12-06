@@ -1,0 +1,7489 @@
+{
+ "version": 2,
+ "roots": [
+  {
+   "entities": [
+    {
+     "uid": "34d42b94-81f5-8745-a60e-33daff8bb7c1",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "34d42b94-81f5-8745-a60e-33daff8bb7c1"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Main Camera",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1000.0,
+         "y": 382.29998779296877,
+         "z": -380.0
+        },
+        "rotation_euler": {
+         "x": 12.0,
+         "y": 2.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "nil"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_camera_component": true,
+      "camera_component": {
+       "camera": {
+        "projection_mode": 0,
+        "field_of_view": 60.0,
+        "near_clip": 0.10000000149011612,
+        "far_clip": 14000.0,
+        "viewport_position": {
+         "x": 0,
+         "y": 0
+        },
+        "viewport_size": {
+         "width": 1274,
+         "height": 833
+        },
+        "orthographic_size": 5.0,
+        "aspect_ratio": 1.529411792755127,
+        "aspect_locked": false,
+        "frustum_locked": false
+       },
+       "include_layers": {
+        "mask": -1
+       },
+       "exclude_layers": {
+        "mask": 0
+       }
+      },
+      "has_audio_listener_component": true,
+      "audio_listener_component": {},
+      "has_script_component": true,
+      "script_component": {
+       "script_components": [
+        {
+         "type": "ValleyCamera",
+         "@slot": "abec8961-a07f-f64e-bb40-ebca9a7768fb",
+         "waypoints": "1000.0 382.3 -380.0 12.0 2.0 3.0; 1001.5 292.2 -130.0 10.0 3.0 0.0; 1030.0 106.2 230.0 9.0 4.0 0.0; 1052.0 58.6 600.0 2.0 8.0 0.0; 1059.0 57.8 659.0 -1.0 9.5 0.0; 1060.0 52.7 700.0 -2.0 10.0 3.0; 1056.0 54.0 750.0 0.0 6.0 0.0; 1041.0 92.8 1024.0 1.0 -1.0 0.0; 1000.0 95.9 1180.0 2.0 -6.0 0.0; 720.0 297.4 1480.0 4.0 -40.0 2.0; 520.0 464.6 1880.0 14.0 125.0 3.0; 1460.0 161.9 1120.0 8.0 200.0 0.0; 1200.0 167.7 220.0 10.0 190.0 2.0",
+         "travelSpeed": 18.0,
+         "minSegmentSeconds": 4.0,
+         "turnDegreesPerSecond": 20.0,
+         "lookSensitivity": 10.0,
+         "flySpeed": 25.0,
+         "walkSpeed": 1.600000023841858,
+         "eyeHeight": 1.7000000476837159,
+         "terrain": {
+          "flags": 2,
+          "uid": "a4159050-7e6d-9d43-acc3-4b4ef23e7585"
+         },
+         "walkerBodyPrefab": "app:/data/Prefabs/Walker.pfb",
+         "tourClearance": 2.0,
+         "mode": 0,
+         "ground": "",
+         "hasFinishedLoop": false
+        },
+        {
+         "type": "ValleyBenchmark",
+         "@slot": "e9bdbbaf-846a-1f4c-922b-b706fd64a7a7",
+         "cameraEntity": {
+          "flags": 2,
+          "uid": "34d42b94-81f5-8745-a60e-33daff8bb7c1"
+         },
+         "warmUpSeconds": 3.0,
+         "isRunning": false,
+         "summary": ""
+        },
+        {
+         "type": "ValleyBalls",
+         "@slot": "93126ec2-1f63-d545-bde3-8ba986090dd7",
+         "ballPrefab": "app:/data/Prefabs/Ball.pfb",
+         "count": 5,
+         "speed": 7.0,
+         "lifetime": 30.0,
+         "reach": 14.0
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "uid": "eaf59a8e-d5da-c347-b77a-2b9ab91da61b",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "eaf59a8e-d5da-c347-b77a-2b9ab91da61b"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Sky & Directional Light",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 0.0,
+         "y": 1.0,
+         "z": 0.0
+        },
+        "rotation_euler": {
+         "x": -146.0,
+         "y": 208.0,
+         "z": 180.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "nil"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_light_component": true,
+      "light_component": {
+       "enabled": true,
+       "light": {
+        "type": 2,
+        "intensity": 9.0,
+        "indirect_intensity": 1.0,
+        "volumetric_intensity": 1.0,
+        "color": {
+         "r": 1.0,
+         "g": 0.9599999785423279,
+         "b": 0.8999999761581421,
+         "a": 1.0
+        },
+        "casts_shadows": true,
+        "shadow_params": {
+         "type": 1,
+         "depth": 0,
+         "resolution": 2,
+         "depth_bias_texels": 0.5,
+         "slope_bias_texels": 0.5,
+         "normal_bias_texels": 0.5,
+         "near_plane": 0.20000000298023225,
+         "far_plane": 900.0,
+         "show_coverage": false,
+         "pcf": {
+          "x_offset": 1.0,
+          "y_offset": 1.0
+         }
+        },
+        "contact_shadow": {
+         "enabled": true,
+         "ray_length": 0.30000001192092898,
+         "occluder_thickness": 0.029999999329447748,
+         "max_distance": 50.0,
+         "opacity": 1.0
+        },
+        "directional_data": {},
+        "directional_shadow_params": {
+         "splits": 4,
+         "distribution": 0.8999999761581421,
+         "stabilize": true
+        }
+       }
+      },
+      "has_skylight_component": true,
+      "skylight_component": {
+       "mode": 1,
+       "atmosphere_sun": true,
+       "sky_brightness": 1.0,
+       "turbidity": 2.4000000953674318,
+       "cloud_mode": 2,
+       "cloud_coverage": 0.3199999928474426,
+       "cloud_macro_variation": 1.5,
+       "cloud_base_altitude": 27500.0,
+       "cloud_thickness": 40000.0,
+       "cloud_size": 20000.0,
+       "cloud_density": 1.5,
+       "cloud_shadow_strength": 0.3499999940395355,
+       "cloud_brightness": 1.0,
+       "cloud_world_space_altitude": true,
+       "cloud_shadows": false,
+       "cloud_shadow_opacity": 1.0,
+       "cloud_softness": 0.800000011920929,
+       "cloud_detail_erode": 0.699999988079071,
+       "cloud_speed": 15.0,
+       "cloud_wind_direction": 35.0,
+       "irradiance_intensity": 1.0,
+       "irradiance_tint": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+       },
+       "irradiance_quality": 1,
+       "irradiance_use_sky": true,
+       "cubemap": {
+        "uid": "nil"
+       }
+      },
+      "has_script_component": true,
+      "script_component": {
+       "script_components": [
+        {
+         "type": "SunCycle",
+         "@slot": "b5fd7888-e8d1-a348-9cfd-aac4716f17e3",
+         "elevation": 34.0,
+         "yaw": 208.0,
+         "minElevation": 6.0,
+         "maxElevation": 58.0,
+         "degreesPerSecond": 8.0,
+         "eveningElevation": 23.0,
+         "isPassing": false,
+         "isEvening": false
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "uid": "169e3ec7-01c0-a649-8025-aa6a26e7cc8b",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "169e3ec7-01c0-a649-8025-aa6a26e7cc8b"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Reflection Probe  Global",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1176.0,
+         "y": 6.0,
+         "z": 408.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": -0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "nil"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_reflection_probe_component": true,
+      "reflection_probe_component": {
+       "probe": {
+        "type": 1,
+        "method": 0,
+        "intensity": 1.0,
+        "sphere_data": {
+         "range": 9000.0
+        }
+       },
+       "update_mode": 1,
+       "update_interval": 0.0,
+       "faces_per_frame": 1,
+       "apply_prefilter": true,
+       "resolution": 4,
+       "capture_sky": true,
+       "capture_shadows": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "uid": "ec68a154-b211-bb4a-b039-68b6fc0cc429",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "ec68a154-b211-bb4a-b039-68b6fc0cc429"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Volume Global",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": -0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "nil"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_volume_component": true,
+      "volume_component": {
+       "mode": 1,
+       "priority": 0,
+       "weight": 1.0,
+       "blend_distance": 1.0,
+       "extents": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+       }
+      },
+      "has_auto_exposure_component": true,
+      "auto_exposure_component": {
+       "enabled": true,
+       "settings": {
+        "settings_version": 3,
+        "compensation": 1.0,
+        "compensation_curve": {
+         "linked": true,
+         "channels": {
+          "value0": {
+           "keys": []
+          }
+         }
+        },
+        "min_ev": -10.0,
+        "max_ev": 20.0,
+        "low_percentile": 0.10000000149011612,
+        "high_percentile": 0.8999999761581421,
+        "speed_up": 3.0,
+        "speed_down": 1.0,
+        "metering_mode": 0,
+        "metering_area": 0.699999988079071,
+        "local_highlight_contrast": 0.800000011920929,
+        "local_shadow_contrast": 0.800000011920929,
+        "local_detail_strength": 1.0,
+        "local_blurred_blend": 0.6000000238418579,
+        "local_blurred_kernel_percent": 50.0,
+        "local_middle_grey_bias": 0.0
+       }
+      },
+      "has_tonemapping_component": true,
+      "tonemapping_component": {
+       "enabled": true,
+       "settings": {
+        "exposure": 1.0,
+        "method": 16,
+        "temperature": 0.0,
+        "tint": 0.0,
+        "contrast": 1.0,
+        "saturation": 1.0,
+        "lift": {
+         "r": 0.5,
+         "g": 0.5,
+         "b": 0.5,
+         "a": 1.0
+        },
+        "gamma": {
+         "r": 0.5,
+         "g": 0.5,
+         "b": 0.5,
+         "a": 1.0
+        },
+        "gain": {
+         "r": 0.5,
+         "g": 0.5,
+         "b": 0.5,
+         "a": 1.0
+        },
+        "vignette_intensity": 0.0,
+        "vignette_smoothness": 0.5,
+        "grain_intensity": 0.0,
+        "dithering": true
+       }
+      },
+      "has_assao_component": true,
+      "assao_component": {
+       "enabled": false,
+       "settings": {
+        "radius": 1.2000000476837159,
+        "shadow_multiplier": 1.0,
+        "shadow_power": 1.0,
+        "shadow_clamp": 0.9800000190734863,
+        "horizon_angle_threshold": 0.05999999865889549,
+        "fade_out_from": 50.0,
+        "fade_out_to": 200.0,
+        "quality_level": 3,
+        "adaptive_quality_limit": 0.44999998807907107,
+        "blur_pass_count": 2,
+        "sharpness": 0.9800000190734863,
+        "temporal_supersampling_angle_offset": 0.0,
+        "temporal_supersampling_radius_offset": 1.0,
+        "detail_shadow_strength": 0.5,
+        "generate_normals": false
+       }
+      },
+      "has_gtao_component": true,
+      "gtao_component": {
+       "enabled": true,
+       "settings": {
+        "radius": 0.5,
+        "visibility_bitmask": false,
+        "falloff_range": 0.30000001192092898,
+        "max_screen_radius": 0.25,
+        "final_power": 2.200000047683716,
+        "intensity": 1.0,
+        "occluder_thickness": 0.25,
+        "quality_level": 1,
+        "resolution": 2,
+        "denoise_passes": 0,
+        "enable_temporal": true,
+        "temporal_history": 0.8999999761581421,
+        "temporal_depth_threshold": 0.10000000149011612,
+        "bent_normal_strength": 0.0,
+        "multi_bounce": true,
+        "generate_normals": false,
+        "normal_map_detail": 1.0
+       }
+      },
+      "has_bloom_component": true,
+      "bloom_component": {
+       "enabled": false,
+       "settings": {
+        "threshold": 0.0,
+        "soft_knee": 0.5,
+        "clamp": 100.0,
+        "intensity": 0.15000000596046449,
+        "scatter": 0.699999988079071,
+        "mip_count": 8,
+        "mip0_tint": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "mip1_tint": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "mip2_tint": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "mip3_tint": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "mip4_tint": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "mip5_tint": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "dirt_intensity": 0.0,
+        "dirt_texture": {
+         "uid": "nil"
+        }
+       }
+      },
+      "has_fxaa_component": true,
+      "fxaa_component": {
+       "enabled": false
+      },
+      "has_taa_component": true,
+      "taa_component": {
+       "enabled": true,
+       "settings": {
+        "settings_version": 1,
+        "temporal_sample_count": 8,
+        "jitter_amplitude": 1.0,
+        "history_blend": 0.8199999928474426,
+        "sharpen": 0.5,
+        "depth_reject_scale": 1.0,
+        "variance_clip_scale": 1.350000023841858
+       }
+      },
+      "has_ssr_component": true,
+      "ssr_component": {
+       "enabled": false,
+       "settings": {
+        "fidelityfx": {
+         "max_steps": 64,
+         "max_rays": 4,
+         "depth_tolerance": 0.10000000149011612,
+         "brightness": 1.0,
+         "facing_reflections_fading": 0.10000000149011612,
+         "roughness_depth_tolerance": 1.0,
+         "screen_edge_fade": 0.10000000149011612,
+         "resolution": 2,
+         "enable_cone_tracing": false,
+         "cone_tracing": {
+          "cone_angle_bias": 0.05000000074505806,
+          "max_mip_level": 6,
+          "blur_base_sigma": 1.0
+         },
+         "enable_temporal_accumulation": true,
+         "temporal": {
+          "history_strength": 0.8999999761581421,
+          "depth_threshold": 0.009999999776482582,
+          "motion_scale_pixels": 120.0,
+          "normal_dot_threshold": 0.949999988079071,
+          "max_accum_frames": 8
+         },
+         "enable_spatial_denoise": false,
+         "spatial_denoise": {
+          "depth_sigma": 0.019999999552965165,
+          "normal_power": 64.0,
+          "luma_sigma": 1.0,
+          "passes": 3
+         }
+        }
+       }
+      },
+      "has_ssil_component": true,
+      "ssil_component": {
+       "enabled": false,
+       "settings": {
+        "max_rays": 4,
+        "max_steps": 64,
+        "depth_tolerance": 0.15000000596046449,
+        "thickness": 0.5,
+        "brightness": 0.5,
+        "max_distance": 300.0,
+        "resolution": 1,
+        "enable_multi_bounce": true,
+        "multi_bounce_intensity": 0.800000011920929,
+        "enable_spatial_denoise": true,
+        "spatial_denoise": {
+         "depth_sigma": 0.019999999552965165,
+         "normal_power": 64.0,
+         "luma_sigma": 4.0,
+         "passes": 4,
+         "full_res_passes": 0,
+         "max_step": 16
+        },
+        "enable_temporal_accumulation": true,
+        "temporal": {
+         "history_strength": 0.8999999761581421,
+         "depth_threshold": 0.20000000298023225,
+         "normal_dot_threshold": 0.6000000238418579,
+         "max_accum_frames": 16
+        }
+       }
+      },
+      "has_gi_component": true,
+      "gi_component": {
+       "enabled": true,
+       "settings": {
+        "diffuse": {
+         "intensity": 1.0,
+         "quality": 1.0,
+         "screen_traces": true,
+         "update_speed": 1.0,
+         "max_trace_distance": 200.0
+        },
+        "reflections": {
+         "enabled": true,
+         "quality": 1.0,
+         "screen_traces": true,
+         "max_roughness_to_trace": 0.4000000059604645
+        },
+        "ambient_occlusion": {
+         "enabled": true,
+         "intensity": 1.0
+        },
+        "scene": {
+         "lighting_quality": 1.0,
+         "detail": 1.0,
+         "view_distance": 200.0,
+         "lighting_update_speed": 1.0,
+         "surface_cache_resolution": 1.0
+        },
+        "distance_field": {
+         "levels_per_update": 1,
+         "level_blend_band": 4.0
+        }
+       }
+      },
+      "has_fog_component": true,
+      "fog_component": {
+       "enabled": true,
+       "settings": {
+        "attenuation_distance": 9000.0,
+        "base_height": -14.0,
+        "maximum_height": 7000.0,
+        "start_distance": 150.0,
+        "max_opacity": 1.0,
+        "albedo": {
+         "r": 0.6600000262260437,
+         "g": 0.800000011920929,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "anisotropy": 0.20000000298023225,
+        "sun_scattering": 1.2000000476837159,
+        "ambient_scattering": 1.0,
+        "sky_affect": 0.5,
+        "sky_distance": 5000.0,
+        "volumetric": false,
+        "volumetric_distance": 64.0,
+        "volumetric_quality": 1,
+        "volumetric_slice_uniformity": 0.75,
+        "volumetric_history": 0.8999999761581421
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "uid": "a4159050-7e6d-9d43-acc3-4b4ef23e7585",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "a4159050-7e6d-9d43-acc3-4b4ef23e7585"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Valley",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": -0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "nil"
+       },
+       "children": [
+        {
+         "uid": "25d8be99-d0f1-7e4b-a4e7-f362397d6dbf"
+        },
+        {
+         "uid": "83d4c12e-3ee0-624d-892b-be1ef115855c"
+        },
+        {
+         "uid": "a5abf2b7-dff9-8c4d-b23a-88b9920969e9"
+        },
+        {
+         "uid": "53ddccec-caaa-ae4a-a7e5-2d42a2fc4f3f"
+        },
+        {
+         "uid": "62890aed-558e-214b-be3b-caa76c4790a7"
+        },
+        {
+         "uid": "5608c13e-d6b2-594d-b043-ae767243521c"
+        },
+        {
+         "uid": "11fccc98-40a1-1741-808d-0d7d54fa1f3c"
+        },
+        {
+         "uid": "5bc44652-f2c5-d343-88e0-0a50f535f0d3"
+        },
+        {
+         "uid": "dec81a03-3743-d540-9564-e3caedd8f758"
+        },
+        {
+         "uid": "c62fe0dc-09d6-e443-bbe3-26bf516d5340"
+        }
+       ],
+       "active": true
+      },
+      "has_terrain_component": true,
+      "terrain_component": {
+       "layout": {
+        "sample_spacing": 1.0,
+        "tile_quads": 256,
+        "tiles_x": 8,
+        "tiles_z": 8,
+        "height_min": -74.0,
+        "height_max": 726.0
+       },
+       "material": {
+        "uid": "8832214a-fb2e-5e4b-842b-86d9de48ad5d"
+       },
+       "patch_quads": 32,
+       "detail_distance": 48.0,
+       "casts_shadows": true,
+       "collision": true,
+       "physics_material": {
+        "uid": "nil"
+       },
+       "bake_key": "39e3ec82fda9d3cf",
+       "layers": [
+        {
+         "name": "Meadow",
+         "albedo": {
+          "uid": "8e4b917a-2959-c348-8990-0d160b1096ad"
+         },
+         "normal": {
+          "uid": "e87ef923-3eaf-a740-ac1f-f6819559eef3"
+         },
+         "size": 4.0,
+         "roughness": 0.9200000166893005,
+         "normal_strength": 1.0,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 0.0,
+         "break_up_tiling": true,
+         "far_size": 14.0,
+         "far_distance": 160.0
+        },
+        {
+         "name": "Alpine Grass",
+         "albedo": {
+          "uid": "40e31796-2176-6946-b7bf-69637e436479"
+         },
+         "normal": {
+          "uid": "daaecaa8-0ac9-7c4e-876d-da4b7a2d5821"
+         },
+         "size": 6.0,
+         "roughness": 0.8999999761581421,
+         "normal_strength": 1.0,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 35.0,
+         "break_up_tiling": true,
+         "far_size": 18.0,
+         "far_distance": 160.0
+        },
+        {
+         "name": "Grassy Rock",
+         "albedo": {
+          "uid": "f751be6f-79c4-3642-849e-0dcab1401f37"
+         },
+         "normal": {
+          "uid": "a61a5a5e-fc22-4e48-8a84-88f275c3ffea"
+         },
+         "size": 8.0,
+         "roughness": 0.8500000238418579,
+         "normal_strength": 1.100000023841858,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 70.0,
+         "break_up_tiling": true,
+         "far_size": 48.0,
+         "far_distance": 240.0
+        },
+        {
+         "name": "Dirt",
+         "albedo": {
+          "uid": "c992bd59-c296-5f40-bbc8-c9b1a42f553f"
+         },
+         "normal": {
+          "uid": "85a75915-209e-d141-8319-5dd55d364fba"
+         },
+         "size": 2.5,
+         "roughness": 0.8999999761581421,
+         "normal_strength": 1.0,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 15.0,
+         "break_up_tiling": false,
+         "far_size": 8.0,
+         "far_distance": 160.0
+        },
+        {
+         "name": "Gravel",
+         "albedo": {
+          "uid": "561c495b-c410-b74e-95c6-8ed36ec82165"
+         },
+         "normal": {
+          "uid": "43df8b19-7f53-fb44-83af-0051d62e7d89"
+         },
+         "size": 2.5,
+         "roughness": 0.8799999952316284,
+         "normal_strength": 1.2000000476837159,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 50.0,
+         "break_up_tiling": false,
+         "far_size": 8.0,
+         "far_distance": 160.0
+        },
+        {
+         "name": "Shore Sand",
+         "albedo": {
+          "uid": "4d8dcb57-2b22-4042-813e-feb1b3e31d37"
+         },
+         "normal": {
+          "uid": "f606bef0-918a-a747-842e-eff8ea02b789"
+         },
+         "size": 3.0,
+         "roughness": 0.800000011920929,
+         "normal_strength": 0.8999999761581421,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 25.0,
+         "break_up_tiling": false,
+         "far_size": 0.0,
+         "far_distance": 160.0
+        },
+        {
+         "name": "Scree",
+         "albedo": {
+          "uid": "b42bd826-cee5-ad4c-b89e-a033b600be6b"
+         },
+         "normal": {
+          "uid": "2c5455bc-b1f5-c440-8ed0-985812f193eb"
+         },
+         "size": 8.0,
+         "roughness": 0.8500000238418579,
+         "normal_strength": 1.2000000476837159,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 80.0,
+         "break_up_tiling": true,
+         "far_size": 48.0,
+         "far_distance": 240.0
+        },
+        {
+         "name": "Cliff",
+         "albedo": {
+          "uid": "ed882690-b9db-8b4a-90a5-fe2fa4262666"
+         },
+         "normal": {
+          "uid": "70b22b25-3917-2a47-82c5-8b0184be6c37"
+         },
+         "size": 16.0,
+         "roughness": 0.800000011920929,
+         "normal_strength": 1.2999999523162842,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 0.0,
+         "break_up_tiling": true,
+         "far_size": 112.0,
+         "far_distance": 400.0
+        },
+        {
+         "name": "Snow",
+         "albedo": {
+          "uid": "51d72ea0-b8af-3447-a09d-bf50b9be34fc"
+         },
+         "normal": {
+          "uid": "d82d6b88-42b3-3b42-950e-5d50a032f477"
+         },
+         "size": 10.0,
+         "roughness": 0.550000011920929,
+         "normal_strength": 0.800000011920929,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 40.0,
+         "break_up_tiling": false,
+         "far_size": 40.0,
+         "far_distance": 240.0
+        },
+        {
+         "name": "Forest Floor",
+         "albedo": {
+          "uid": "c52bb901-223e-ea42-bd82-5f6affd34b62"
+         },
+         "normal": {
+          "uid": "01c5583b-1354-474d-9fc4-92577543a40e"
+         },
+         "size": 3.0,
+         "roughness": 0.9200000166893005,
+         "normal_strength": 1.0,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 60.0,
+         "break_up_tiling": true,
+         "far_size": 10.0,
+         "far_distance": 160.0
+        },
+        {
+         "name": "Conifer Canopy",
+         "albedo": {
+          "uid": "5db92f65-9c27-4149-b51b-9f429b115cce"
+         },
+         "normal": {
+          "uid": "4027c3d5-3357-7542-b2d3-906f7545f979"
+         },
+         "size": 40.0,
+         "roughness": 0.949999988079071,
+         "normal_strength": 1.399999976158142,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 20.0,
+         "break_up_tiling": true,
+         "far_size": 0.0,
+         "far_distance": 400.0
+        }
+       ]
+      },
+      "has_foliage_component": true,
+      "foliage_component": {
+       "types": [
+        {
+         "uid": "a68fe87e-13db-f24b-9532-bce0cc54bf7c"
+        },
+        {
+         "uid": "fdc392ff-2079-5b47-89fe-d99d8a4bf88d"
+        },
+        {
+         "uid": "1f1e35b3-60ed-f143-a514-5d1461d716d2"
+        },
+        {
+         "uid": "dabc3328-4778-3741-bad6-955b8daa02f5"
+        },
+        {
+         "uid": "d9ac6a5e-fb48-0a4d-9eed-e08cb3993d31"
+        },
+        {
+         "uid": "3a4c37f4-8e01-9b47-9a70-efd0c1683837"
+        },
+        {
+         "uid": "b67ac744-c1ee-4947-8212-5f90a39080a2"
+        },
+        {
+         "uid": "1af3de77-1f1d-4948-a10d-03d81d656c6f"
+        },
+        {
+         "uid": "632c152d-1104-6c45-ade3-3cf2ea71341e"
+        },
+        {
+         "uid": "0e1bd15d-a23c-a546-9bd2-bd16c20961b4"
+        },
+        {
+         "uid": "655db254-0996-304b-8fbf-fe3dd0044ca8"
+        },
+        {
+         "uid": "f0a8e197-14ae-2c42-b060-5a08d9de3ae1"
+        },
+        {
+         "uid": "c74e79d5-ed1e-2540-bad0-ff303981188d"
+        },
+        {
+         "uid": "10c5f8f3-955b-3248-95a5-1dd4606a428a"
+        },
+        {
+         "uid": "2aba4bcb-b758-584b-816b-1ec124fe0108"
+        },
+        {
+         "uid": "6ab3c8df-a8fc-3644-a53d-767f7874f855"
+        },
+        {
+         "uid": "0b1978e5-5156-2e4c-b7db-34b9a72deac2"
+        },
+        {
+         "uid": "4ab44347-5ea4-2e42-8fc4-c16acd7d0b8c"
+        },
+        {
+         "uid": "3a60ddd7-f8a1-7a4e-8656-8aa2a4e73bc1"
+        },
+        {
+         "uid": "805d4e03-885a-4249-ba90-409ed988b7b9"
+        },
+        {
+         "uid": "bbcb87d3-f4f3-0447-bbb7-68ef5f17554b"
+        },
+        {
+         "uid": "abb7d01b-5834-d249-b5c7-4ad52268e9c8"
+        },
+        {
+         "uid": "8524bf91-81ac-e040-a5e3-4f3bae4bbeba"
+        },
+        {
+         "uid": "d5e30dbc-ab8f-0d48-92df-dae5ce29f5b3"
+        },
+        {
+         "uid": "ce6b22dc-75fa-1544-be40-cb4ac78f4952"
+        },
+        {
+         "uid": "ecdfa96d-5b3d-4e41-8dcd-74d72de55cb5"
+        }
+       ],
+       "instances": {
+        "uid": "4bb22fde-c6d0-3f47-b22f-6fc205b46be2"
+       },
+       "density_scale": 1.0,
+       "distance_scale": 1.0,
+       "casts_shadows": true,
+       "placement_rules": [
+        {
+         "type": {
+          "uid": "fb8cafcf-de0e-174d-9d76-b5ddc92787f3"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 300.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.2800000011920929,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "fb8cafcf-de0e-174d-9d76-b5ddc92787f3"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 300.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.14000000059604646,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "d73f8d00-3654-2d48-a6d3-7e7f440bfbb1"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 300.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.2800000011920929,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "d73f8d00-3654-2d48-a6d3-7e7f440bfbb1"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 300.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.14000000059604646,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "dd5d6f1e-4582-c04a-a709-b98760e46bb7"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 120.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.2800000011920929,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "dd5d6f1e-4582-c04a-a709-b98760e46bb7"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 120.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.14000000059604646,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "145009ae-c0e6-4e4b-b0e4-655c9be909ca"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 60.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.2800000011920929,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "145009ae-c0e6-4e4b-b0e4-655c9be909ca"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 60.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.14000000059604646,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3075fda5-3c5b-534d-bd3d-120f7b42099a"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 250.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.2800000011920929,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3075fda5-3c5b-534d-bd3d-120f7b42099a"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 250.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.14000000059604646,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "30c07de1-b96b-fc4d-bc1c-475804deef7a"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 1.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.2800000011920929,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "a52b1646-7be8-dd4d-bb07-e6c1878c7871"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 1.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.2800000011920929,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "272b9dea-edf7-e246-b407-02424f97e782"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 1.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.2800000011920929,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "e57f42af-0518-9040-b3b3-ad843c9cccb4"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 1.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 0.0,
+         "cluster_cover": 0.5,
+         "outside_clusters": false,
+         "seed": 0
+        },
+        {
+         "type": {
+          "uid": "fb8cafcf-de0e-174d-9d76-b5ddc92787f3"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 200.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.2800000011920929,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "fb8cafcf-de0e-174d-9d76-b5ddc92787f3"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 200.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.14000000059604646,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "d73f8d00-3654-2d48-a6d3-7e7f440bfbb1"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 100.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.2800000011920929,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "d73f8d00-3654-2d48-a6d3-7e7f440bfbb1"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 100.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.14000000059604646,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "145009ae-c0e6-4e4b-b0e4-655c9be909ca"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 150.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.2800000011920929,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "145009ae-c0e6-4e4b-b0e4-655c9be909ca"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 150.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.14000000059604646,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3075fda5-3c5b-534d-bd3d-120f7b42099a"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 300.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.2800000011920929,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3075fda5-3c5b-534d-bd3d-120f7b42099a"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 300.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.14000000059604646,
+         "outside_clusters": true,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "145009ae-c0e6-4e4b-b0e4-655c9be909ca"
+         },
+         "mode": 1,
+         "layer": 2,
+         "every_layer": false,
+         "density": 100.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3075fda5-3c5b-534d-bd3d-120f7b42099a"
+         },
+         "mode": 1,
+         "layer": 2,
+         "every_layer": false,
+         "density": 150.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "30c07de1-b96b-fc4d-bc1c-475804deef7a"
+         },
+         "mode": 1,
+         "layer": 2,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "a52b1646-7be8-dd4d-bb07-e6c1878c7871"
+         },
+         "mode": 1,
+         "layer": 2,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "272b9dea-edf7-e246-b407-02424f97e782"
+         },
+         "mode": 1,
+         "layer": 2,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "e57f42af-0518-9040-b3b3-ad843c9cccb4"
+         },
+         "mode": 1,
+         "layer": 2,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "30c07de1-b96b-fc4d-bc1c-475804deef7a"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "30c07de1-b96b-fc4d-bc1c-475804deef7a"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "a52b1646-7be8-dd4d-bb07-e6c1878c7871"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "a52b1646-7be8-dd4d-bb07-e6c1878c7871"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "272b9dea-edf7-e246-b407-02424f97e782"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "272b9dea-edf7-e246-b407-02424f97e782"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "e57f42af-0518-9040-b3b3-ad843c9cccb4"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "e57f42af-0518-9040-b3b3-ad843c9cccb4"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3075fda5-3c5b-534d-bd3d-120f7b42099a"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 120.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3075fda5-3c5b-534d-bd3d-120f7b42099a"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 120.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "56582562-21c7-224c-9e3c-7bb148a9c572"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 1.2000000476837159,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "56582562-21c7-224c-9e3c-7bb148a9c572"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 1.2000000476837159,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "43a02c2d-e84b-1f43-8e0b-4047e7de98bd"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "43a02c2d-e84b-1f43-8e0b-4047e7de98bd"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "cb662007-6045-5f49-b84d-b552f58e4b86"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "cb662007-6045-5f49-b84d-b552f58e4b86"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "915b2ee4-6e4c-6946-bcf7-0b3c02a7fc24"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "915b2ee4-6e4c-6946-bcf7-0b3c02a7fc24"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "2b73df0b-1b83-4b42-8754-3583aefe5407"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "2b73df0b-1b83-4b42-8754-3583aefe5407"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "30c07de1-b96b-fc4d-bc1c-475804deef7a"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "30c07de1-b96b-fc4d-bc1c-475804deef7a"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "a52b1646-7be8-dd4d-bb07-e6c1878c7871"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "a52b1646-7be8-dd4d-bb07-e6c1878c7871"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "272b9dea-edf7-e246-b407-02424f97e782"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "272b9dea-edf7-e246-b407-02424f97e782"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "e57f42af-0518-9040-b3b3-ad843c9cccb4"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "e57f42af-0518-9040-b3b3-ad843c9cccb4"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3075fda5-3c5b-534d-bd3d-120f7b42099a"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 120.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3075fda5-3c5b-534d-bd3d-120f7b42099a"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 120.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "56582562-21c7-224c-9e3c-7bb148a9c572"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 1.2000000476837159,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "56582562-21c7-224c-9e3c-7bb148a9c572"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 1.2000000476837159,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "43a02c2d-e84b-1f43-8e0b-4047e7de98bd"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "43a02c2d-e84b-1f43-8e0b-4047e7de98bd"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "cb662007-6045-5f49-b84d-b552f58e4b86"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "cb662007-6045-5f49-b84d-b552f58e4b86"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "915b2ee4-6e4c-6946-bcf7-0b3c02a7fc24"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "915b2ee4-6e4c-6946-bcf7-0b3c02a7fc24"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "2b73df0b-1b83-4b42-8754-3583aefe5407"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "2b73df0b-1b83-4b42-8754-3583aefe5407"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "30c07de1-b96b-fc4d-bc1c-475804deef7a"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "30c07de1-b96b-fc4d-bc1c-475804deef7a"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "a52b1646-7be8-dd4d-bb07-e6c1878c7871"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "a52b1646-7be8-dd4d-bb07-e6c1878c7871"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "272b9dea-edf7-e246-b407-02424f97e782"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "272b9dea-edf7-e246-b407-02424f97e782"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "e57f42af-0518-9040-b3b3-ad843c9cccb4"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "e57f42af-0518-9040-b3b3-ad843c9cccb4"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 15.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3075fda5-3c5b-534d-bd3d-120f7b42099a"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 120.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3075fda5-3c5b-534d-bd3d-120f7b42099a"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 120.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "56582562-21c7-224c-9e3c-7bb148a9c572"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 1.2000000476837159,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "56582562-21c7-224c-9e3c-7bb148a9c572"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 1.2000000476837159,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "43a02c2d-e84b-1f43-8e0b-4047e7de98bd"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "43a02c2d-e84b-1f43-8e0b-4047e7de98bd"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "cb662007-6045-5f49-b84d-b552f58e4b86"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "cb662007-6045-5f49-b84d-b552f58e4b86"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "915b2ee4-6e4c-6946-bcf7-0b3c02a7fc24"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "915b2ee4-6e4c-6946-bcf7-0b3c02a7fc24"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "2b73df0b-1b83-4b42-8754-3583aefe5407"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "2b73df0b-1b83-4b42-8754-3583aefe5407"
+         },
+         "mode": 1,
+         "layer": 9,
+         "every_layer": false,
+         "density": 2.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "18b7d5ba-dff0-7b43-99d8-8c1d83e6e2ee"
+         },
+         "mode": 1,
+         "layer": 6,
+         "every_layer": false,
+         "density": 25.0,
+         "slope": {
+          "min": 0.0,
+          "max": 50.0
+         },
+         "height": {
+          "min": 0.0,
+          "max": 5000.0
+         },
+         "cluster_size": 14.0,
+         "cluster_cover": 0.550000011920929,
+         "outside_clusters": false,
+         "seed": 11
+        },
+        {
+         "type": {
+          "uid": "4376374c-fe93-8b44-9b36-2f319cc23e8f"
+         },
+         "mode": 1,
+         "layer": 6,
+         "every_layer": false,
+         "density": 25.0,
+         "slope": {
+          "min": 0.0,
+          "max": 50.0
+         },
+         "height": {
+          "min": 0.0,
+          "max": 5000.0
+         },
+         "cluster_size": 14.0,
+         "cluster_cover": 0.550000011920929,
+         "outside_clusters": false,
+         "seed": 11
+        },
+        {
+         "type": {
+          "uid": "18b7d5ba-dff0-7b43-99d8-8c1d83e6e2ee"
+         },
+         "mode": 1,
+         "layer": 4,
+         "every_layer": false,
+         "density": 14.0,
+         "slope": {
+          "min": 0.0,
+          "max": 50.0
+         },
+         "height": {
+          "min": 0.0,
+          "max": 5000.0
+         },
+         "cluster_size": 14.0,
+         "cluster_cover": 0.550000011920929,
+         "outside_clusters": false,
+         "seed": 11
+        },
+        {
+         "type": {
+          "uid": "4376374c-fe93-8b44-9b36-2f319cc23e8f"
+         },
+         "mode": 1,
+         "layer": 4,
+         "every_layer": false,
+         "density": 10.0,
+         "slope": {
+          "min": 0.0,
+          "max": 50.0
+         },
+         "height": {
+          "min": 0.0,
+          "max": 5000.0
+         },
+         "cluster_size": 14.0,
+         "cluster_cover": 0.550000011920929,
+         "outside_clusters": false,
+         "seed": 11
+        },
+        {
+         "type": {
+          "uid": "18b7d5ba-dff0-7b43-99d8-8c1d83e6e2ee"
+         },
+         "mode": 1,
+         "layer": 3,
+         "every_layer": false,
+         "density": 6.0,
+         "slope": {
+          "min": 0.0,
+          "max": 50.0
+         },
+         "height": {
+          "min": 0.0,
+          "max": 5000.0
+         },
+         "cluster_size": 14.0,
+         "cluster_cover": 0.550000011920929,
+         "outside_clusters": false,
+         "seed": 11
+        },
+        {
+         "type": {
+          "uid": "4376374c-fe93-8b44-9b36-2f319cc23e8f"
+         },
+         "mode": 1,
+         "layer": 3,
+         "every_layer": false,
+         "density": 4.0,
+         "slope": {
+          "min": 0.0,
+          "max": 50.0
+         },
+         "height": {
+          "min": 0.0,
+          "max": 5000.0
+         },
+         "cluster_size": 14.0,
+         "cluster_cover": 0.550000011920929,
+         "outside_clusters": false,
+         "seed": 11
+        },
+        {
+         "type": {
+          "uid": "18b7d5ba-dff0-7b43-99d8-8c1d83e6e2ee"
+         },
+         "mode": 1,
+         "layer": 2,
+         "every_layer": false,
+         "density": 4.0,
+         "slope": {
+          "min": 0.0,
+          "max": 50.0
+         },
+         "height": {
+          "min": 0.0,
+          "max": 5000.0
+         },
+         "cluster_size": 14.0,
+         "cluster_cover": 0.550000011920929,
+         "outside_clusters": false,
+         "seed": 11
+        },
+        {
+         "type": {
+          "uid": "4376374c-fe93-8b44-9b36-2f319cc23e8f"
+         },
+         "mode": 1,
+         "layer": 2,
+         "every_layer": false,
+         "density": 4.0,
+         "slope": {
+          "min": 0.0,
+          "max": 50.0
+         },
+         "height": {
+          "min": 0.0,
+          "max": 5000.0
+         },
+         "cluster_size": 14.0,
+         "cluster_cover": 0.550000011920929,
+         "outside_clusters": false,
+         "seed": 11
+        },
+        {
+         "type": {
+          "uid": "18b7d5ba-dff0-7b43-99d8-8c1d83e6e2ee"
+         },
+         "mode": 1,
+         "layer": 5,
+         "every_layer": false,
+         "density": 3.0,
+         "slope": {
+          "min": 0.0,
+          "max": 50.0
+         },
+         "height": {
+          "min": 0.0,
+          "max": 5000.0
+         },
+         "cluster_size": 14.0,
+         "cluster_cover": 0.550000011920929,
+         "outside_clusters": false,
+         "seed": 11
+        },
+        {
+         "type": {
+          "uid": "fff5d24b-3b2d-6b43-a5f5-1cabd62d65da"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 3.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 18.0,
+         "cluster_cover": 0.4000000059604645,
+         "outside_clusters": false,
+         "seed": 21
+        },
+        {
+         "type": {
+          "uid": "bd6a4568-6d5a-924f-8b54-5459c203c50f"
+         },
+         "mode": 1,
+         "layer": 1,
+         "every_layer": false,
+         "density": 3.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 18.0,
+         "cluster_cover": 0.4000000059604645,
+         "outside_clusters": false,
+         "seed": 21
+        },
+        {
+         "type": {
+          "uid": "11f17528-1411-4241-b033-0647b72f5da4"
+         },
+         "mode": 1,
+         "layer": 2,
+         "every_layer": false,
+         "density": 3.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 18.0,
+         "cluster_cover": 0.4000000059604645,
+         "outside_clusters": false,
+         "seed": 21
+        },
+        {
+         "type": {
+          "uid": "e2e65f95-ac3d-6b4a-900e-bdeb58f6458d"
+         },
+         "mode": 1,
+         "layer": 2,
+         "every_layer": false,
+         "density": 3.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 18.0,
+         "cluster_cover": 0.4000000059604645,
+         "outside_clusters": false,
+         "seed": 21
+        },
+        {
+         "type": {
+          "uid": "fff5d24b-3b2d-6b43-a5f5-1cabd62d65da"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 1.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 18.0,
+         "cluster_cover": 0.4000000059604645,
+         "outside_clusters": false,
+         "seed": 21
+        },
+        {
+         "type": {
+          "uid": "11f17528-1411-4241-b033-0647b72f5da4"
+         },
+         "mode": 1,
+         "layer": 0,
+         "every_layer": false,
+         "density": 1.0,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 18.0,
+         "cluster_cover": 0.4000000059604645,
+         "outside_clusters": false,
+         "seed": 21
+        },
+        {
+         "type": {
+          "uid": "a68fe87e-13db-f24b-9532-bce0cc54bf7c"
+         },
+         "mode": 0,
+         "layer": 6,
+         "every_layer": false,
+         "density": 1.2000000476837159,
+         "slope": {
+          "min": 8.0,
+          "max": 60.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 18.0,
+         "cluster_cover": 0.5,
+         "outside_clusters": false,
+         "seed": 1
+        },
+        {
+         "type": {
+          "uid": "fdc392ff-2079-5b47-89fe-d99d8a4bf88d"
+         },
+         "mode": 0,
+         "layer": 2,
+         "every_layer": false,
+         "density": 0.800000011920929,
+         "slope": {
+          "min": 4.0,
+          "max": 45.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 24.0,
+         "cluster_cover": 0.44999998807907107,
+         "outside_clusters": false,
+         "seed": 2
+        },
+        {
+         "type": {
+          "uid": "1f1e35b3-60ed-f143-a514-5d1461d716d2"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.8999999761581421,
+         "slope": {
+          "min": 0.0,
+          "max": 30.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 30.0,
+         "cluster_cover": 0.30000001192092898,
+         "outside_clusters": false,
+         "seed": 3
+        },
+        {
+         "type": {
+          "uid": "dabc3328-4778-3741-bad6-955b8daa02f5"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.6000000238418579,
+         "slope": {
+          "min": 0.0,
+          "max": 30.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 30.0,
+         "cluster_cover": 0.30000001192092898,
+         "outside_clusters": false,
+         "seed": 4
+        },
+        {
+         "type": {
+          "uid": "d9ac6a5e-fb48-0a4d-9eed-e08cb3993d31"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.25,
+         "slope": {
+          "min": 0.0,
+          "max": 25.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 40.0,
+         "cluster_cover": 0.25,
+         "outside_clusters": false,
+         "seed": 5
+        },
+        {
+         "type": {
+          "uid": "3a4c37f4-8e01-9b47-9a70-efd0c1683837"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.029999999329447748,
+         "slope": {
+          "min": 0.0,
+          "max": 20.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 0.0,
+         "cluster_cover": 1.0,
+         "outside_clusters": false,
+         "seed": 6
+        },
+        {
+         "type": {
+          "uid": "b67ac744-c1ee-4947-8212-5f90a39080a2"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 30.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 30.0,
+         "cluster_cover": 0.30000001192092898,
+         "outside_clusters": false,
+         "seed": 3
+        },
+        {
+         "type": {
+          "uid": "1af3de77-1f1d-4948-a10d-03d81d656c6f"
+         },
+         "mode": 0,
+         "layer": 2,
+         "every_layer": false,
+         "density": 0.4000000059604645,
+         "slope": {
+          "min": 0.0,
+          "max": 35.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 24.0,
+         "cluster_cover": 0.30000001192092898,
+         "outside_clusters": false,
+         "seed": 8
+        },
+        {
+         "type": {
+          "uid": "632c152d-1104-6c45-ade3-3cf2ea71341e"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.15000000596046449,
+         "slope": {
+          "min": 0.0,
+          "max": 25.0
+         },
+         "height": {
+          "min": 0.4000000059604645,
+          "max": 5000.0
+         },
+         "cluster_size": 40.0,
+         "cluster_cover": 0.25,
+         "outside_clusters": false,
+         "seed": 5
+        },
+        {
+         "type": {
+          "uid": "0e1bd15d-a23c-a546-9bd2-bd16c20961b4"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "0e1bd15d-a23c-a546-9bd2-bd16c20961b4"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "655db254-0996-304b-8fbf-fe3dd0044ca8"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "655db254-0996-304b-8fbf-fe3dd0044ca8"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "f0a8e197-14ae-2c42-b060-5a08d9de3ae1"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "f0a8e197-14ae-2c42-b060-5a08d9de3ae1"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "c74e79d5-ed1e-2540-bad0-ff303981188d"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "c74e79d5-ed1e-2540-bad0-ff303981188d"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "10c5f8f3-955b-3248-95a5-1dd4606a428a"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "10c5f8f3-955b-3248-95a5-1dd4606a428a"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "2aba4bcb-b758-584b-816b-1ec124fe0108"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "2aba4bcb-b758-584b-816b-1ec124fe0108"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "6ab3c8df-a8fc-3644-a53d-767f7874f855"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.25,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.5,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "6ab3c8df-a8fc-3644-a53d-767f7874f855"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.25,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.25,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "0b1978e5-5156-2e4c-b7db-34b9a72deac2"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.25,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.5,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "0b1978e5-5156-2e4c-b7db-34b9a72deac2"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.25,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.25,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "4ab44347-5ea4-2e42-8fc4-c16acd7d0b8c"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.30000001192092898,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.5,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "4ab44347-5ea4-2e42-8fc4-c16acd7d0b8c"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.30000001192092898,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.25,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3a60ddd7-f8a1-7a4e-8656-8aa2a4e73bc1"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.07999999821186066,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3a60ddd7-f8a1-7a4e-8656-8aa2a4e73bc1"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.07999999821186066,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "805d4e03-885a-4249-ba90-409ed988b7b9"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.07000000029802323,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "805d4e03-885a-4249-ba90-409ed988b7b9"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.07000000029802323,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "bbcb87d3-f4f3-0447-bbb7-68ef5f17554b"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.11999999731779099,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.44999998807907107,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "bbcb87d3-f4f3-0447-bbb7-68ef5f17554b"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.11999999731779099,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.22499999403953553,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "abb7d01b-5834-d249-b5c7-4ad52268e9c8"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.11999999731779099,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.44999998807907107,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "abb7d01b-5834-d249-b5c7-4ad52268e9c8"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.11999999731779099,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.22499999403953553,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "8524bf91-81ac-e040-a5e3-4f3bae4bbeba"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.10000000149011612,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.44999998807907107,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "8524bf91-81ac-e040-a5e3-4f3bae4bbeba"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.10000000149011612,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.22499999403953553,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "d5e30dbc-ab8f-0d48-92df-dae5ce29f5b3"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.10000000149011612,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.44999998807907107,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "d5e30dbc-ab8f-0d48-92df-dae5ce29f5b3"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.10000000149011612,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.22499999403953553,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "0e1bd15d-a23c-a546-9bd2-bd16c20961b4"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "0e1bd15d-a23c-a546-9bd2-bd16c20961b4"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "655db254-0996-304b-8fbf-fe3dd0044ca8"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "655db254-0996-304b-8fbf-fe3dd0044ca8"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "f0a8e197-14ae-2c42-b060-5a08d9de3ae1"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "f0a8e197-14ae-2c42-b060-5a08d9de3ae1"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "c74e79d5-ed1e-2540-bad0-ff303981188d"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "c74e79d5-ed1e-2540-bad0-ff303981188d"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "10c5f8f3-955b-3248-95a5-1dd4606a428a"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "10c5f8f3-955b-3248-95a5-1dd4606a428a"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "2aba4bcb-b758-584b-816b-1ec124fe0108"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "2aba4bcb-b758-584b-816b-1ec124fe0108"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "6ab3c8df-a8fc-3644-a53d-767f7874f855"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.25,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.5,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "6ab3c8df-a8fc-3644-a53d-767f7874f855"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.25,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.25,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "0b1978e5-5156-2e4c-b7db-34b9a72deac2"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.25,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.5,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "0b1978e5-5156-2e4c-b7db-34b9a72deac2"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.25,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.25,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "4ab44347-5ea4-2e42-8fc4-c16acd7d0b8c"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.30000001192092898,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.5,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "4ab44347-5ea4-2e42-8fc4-c16acd7d0b8c"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.30000001192092898,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.25,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3a60ddd7-f8a1-7a4e-8656-8aa2a4e73bc1"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.07999999821186066,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3a60ddd7-f8a1-7a4e-8656-8aa2a4e73bc1"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.07999999821186066,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "805d4e03-885a-4249-ba90-409ed988b7b9"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.07000000029802323,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "805d4e03-885a-4249-ba90-409ed988b7b9"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.07000000029802323,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "bbcb87d3-f4f3-0447-bbb7-68ef5f17554b"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.11999999731779099,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.44999998807907107,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "bbcb87d3-f4f3-0447-bbb7-68ef5f17554b"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.11999999731779099,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.22499999403953553,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "abb7d01b-5834-d249-b5c7-4ad52268e9c8"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.11999999731779099,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.44999998807907107,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "abb7d01b-5834-d249-b5c7-4ad52268e9c8"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.11999999731779099,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.22499999403953553,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "8524bf91-81ac-e040-a5e3-4f3bae4bbeba"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.10000000149011612,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.44999998807907107,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "8524bf91-81ac-e040-a5e3-4f3bae4bbeba"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.10000000149011612,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.22499999403953553,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "d5e30dbc-ab8f-0d48-92df-dae5ce29f5b3"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.10000000149011612,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.44999998807907107,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "d5e30dbc-ab8f-0d48-92df-dae5ce29f5b3"
+         },
+         "mode": 0,
+         "layer": 1,
+         "every_layer": false,
+         "density": 0.10000000149011612,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.22499999403953553,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "0e1bd15d-a23c-a546-9bd2-bd16c20961b4"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "0e1bd15d-a23c-a546-9bd2-bd16c20961b4"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "655db254-0996-304b-8fbf-fe3dd0044ca8"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "655db254-0996-304b-8fbf-fe3dd0044ca8"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "f0a8e197-14ae-2c42-b060-5a08d9de3ae1"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "f0a8e197-14ae-2c42-b060-5a08d9de3ae1"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "c74e79d5-ed1e-2540-bad0-ff303981188d"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "c74e79d5-ed1e-2540-bad0-ff303981188d"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "10c5f8f3-955b-3248-95a5-1dd4606a428a"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "10c5f8f3-955b-3248-95a5-1dd4606a428a"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "2aba4bcb-b758-584b-816b-1ec124fe0108"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "2aba4bcb-b758-584b-816b-1ec124fe0108"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.5,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "6ab3c8df-a8fc-3644-a53d-767f7874f855"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.25,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.5,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "6ab3c8df-a8fc-3644-a53d-767f7874f855"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.25,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.25,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "0b1978e5-5156-2e4c-b7db-34b9a72deac2"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.25,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.5,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "0b1978e5-5156-2e4c-b7db-34b9a72deac2"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.25,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.25,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "4ab44347-5ea4-2e42-8fc4-c16acd7d0b8c"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.30000001192092898,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.5,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "4ab44347-5ea4-2e42-8fc4-c16acd7d0b8c"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.30000001192092898,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.25,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3a60ddd7-f8a1-7a4e-8656-8aa2a4e73bc1"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.07999999821186066,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "3a60ddd7-f8a1-7a4e-8656-8aa2a4e73bc1"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.07999999821186066,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "805d4e03-885a-4249-ba90-409ed988b7b9"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.07000000029802323,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.3400000035762787,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "805d4e03-885a-4249-ba90-409ed988b7b9"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.07000000029802323,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.17000000178813935,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "bbcb87d3-f4f3-0447-bbb7-68ef5f17554b"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.11999999731779099,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.44999998807907107,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "bbcb87d3-f4f3-0447-bbb7-68ef5f17554b"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.11999999731779099,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.22499999403953553,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "abb7d01b-5834-d249-b5c7-4ad52268e9c8"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.11999999731779099,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.44999998807907107,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "abb7d01b-5834-d249-b5c7-4ad52268e9c8"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.11999999731779099,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.22499999403953553,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "8524bf91-81ac-e040-a5e3-4f3bae4bbeba"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.10000000149011612,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.44999998807907107,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "8524bf91-81ac-e040-a5e3-4f3bae4bbeba"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.10000000149011612,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.22499999403953553,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "d5e30dbc-ab8f-0d48-92df-dae5ce29f5b3"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.10000000149011612,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 450.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.44999998807907107,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "d5e30dbc-ab8f-0d48-92df-dae5ce29f5b3"
+         },
+         "mode": 0,
+         "layer": 9,
+         "every_layer": false,
+         "density": 0.10000000149011612,
+         "slope": {
+          "min": 0.0,
+          "max": 40.0
+         },
+         "height": {
+          "min": 450.0,
+          "max": 640.0
+         },
+         "cluster_size": 70.0,
+         "cluster_cover": 0.22499999403953553,
+         "outside_clusters": false,
+         "seed": 101
+        },
+        {
+         "type": {
+          "uid": "ce6b22dc-75fa-1544-be40-cb4ac78f4952"
+         },
+         "mode": 0,
+         "layer": 0,
+         "every_layer": false,
+         "density": 0.05000000074505806,
+         "slope": {
+          "min": 0.0,
+          "max": 25.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 90.0
+         },
+         "cluster_size": 45.0,
+         "cluster_cover": 0.3499999940395355,
+         "outside_clusters": false,
+         "seed": 9
+        },
+        {
+         "type": {
+          "uid": "ce6b22dc-75fa-1544-be40-cb4ac78f4952"
+         },
+         "mode": 0,
+         "layer": 5,
+         "every_layer": false,
+         "density": 0.029999999329447748,
+         "slope": {
+          "min": 0.0,
+          "max": 25.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 30.0
+         },
+         "cluster_size": 45.0,
+         "cluster_cover": 0.3499999940395355,
+         "outside_clusters": false,
+         "seed": 9
+        }
+       ],
+       "bodies_bend_plants": true,
+       "plants_collide": true
+      }
+     }
+    },
+    {
+     "uid": "25d8be99-d0f1-7e4b-a4e7-f362397d6dbf",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "25d8be99-d0f1-7e4b-a4e7-f362397d6dbf"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Heights",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1024.0,
+         "y": 0.0,
+         "z": 1024.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "a4159050-7e6d-9d43-acc3-4b4ef23e7585"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_heightmap_component": true,
+      "terrain_heightmap_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 0.0
+       },
+       "heightmap": {
+        "uid": "dfbcdeaa-2e99-214d-846e-5061565e4792"
+       },
+       "size": {
+        "x": 2048.0,
+        "y": 2048.0
+       },
+       "height_offset": -74.0,
+       "height_scale": 800.0,
+       "blend": 0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "83d4c12e-3ee0-624d-892b-be1ef115855c",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "83d4c12e-3ee0-624d-892b-be1ef115855c"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Paint Alpine Grass",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1024.0,
+         "y": 0.0,
+         "z": 1024.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "a4159050-7e6d-9d43-acc3-4b4ef23e7585"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 100.0
+       },
+       "layer": 1,
+       "weight_map": {
+        "uid": "245d3f65-c892-2a4c-9f29-a1558beef25e"
+       },
+       "size": {
+        "x": 2048.0,
+        "y": 2048.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "a5abf2b7-dff9-8c4d-b23a-88b9920969e9",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "a5abf2b7-dff9-8c4d-b23a-88b9920969e9"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Paint Grassy Rock",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1024.0,
+         "y": 0.0,
+         "z": 1024.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "a4159050-7e6d-9d43-acc3-4b4ef23e7585"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 101.0
+       },
+       "layer": 2,
+       "weight_map": {
+        "uid": "6ac23a3d-9e6f-8241-aa7a-e1397919d118"
+       },
+       "size": {
+        "x": 2048.0,
+        "y": 2048.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "53ddccec-caaa-ae4a-a7e5-2d42a2fc4f3f",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "53ddccec-caaa-ae4a-a7e5-2d42a2fc4f3f"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Paint Dirt",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1024.0,
+         "y": 0.0,
+         "z": 1024.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "a4159050-7e6d-9d43-acc3-4b4ef23e7585"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 102.0
+       },
+       "layer": 3,
+       "weight_map": {
+        "uid": "8527d0a0-304d-d548-be05-2fe48d978192"
+       },
+       "size": {
+        "x": 2048.0,
+        "y": 2048.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "62890aed-558e-214b-be3b-caa76c4790a7",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "62890aed-558e-214b-be3b-caa76c4790a7"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Paint Gravel",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1024.0,
+         "y": 0.0,
+         "z": 1024.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "a4159050-7e6d-9d43-acc3-4b4ef23e7585"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 103.0
+       },
+       "layer": 4,
+       "weight_map": {
+        "uid": "1b51537b-d883-a542-8cdb-cd16da324565"
+       },
+       "size": {
+        "x": 2048.0,
+        "y": 2048.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "5608c13e-d6b2-594d-b043-ae767243521c",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "5608c13e-d6b2-594d-b043-ae767243521c"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Paint Shore Sand",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1024.0,
+         "y": 0.0,
+         "z": 1024.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "a4159050-7e6d-9d43-acc3-4b4ef23e7585"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 104.0
+       },
+       "layer": 5,
+       "weight_map": {
+        "uid": "a274c6cf-89b0-f44f-9549-0098075496b2"
+       },
+       "size": {
+        "x": 2048.0,
+        "y": 2048.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "11fccc98-40a1-1741-808d-0d7d54fa1f3c",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "11fccc98-40a1-1741-808d-0d7d54fa1f3c"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Paint Scree",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1024.0,
+         "y": 0.0,
+         "z": 1024.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "a4159050-7e6d-9d43-acc3-4b4ef23e7585"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 105.0
+       },
+       "layer": 6,
+       "weight_map": {
+        "uid": "5632edb1-30c3-c544-b578-e569035ce310"
+       },
+       "size": {
+        "x": 2048.0,
+        "y": 2048.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "5bc44652-f2c5-d343-88e0-0a50f535f0d3",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "5bc44652-f2c5-d343-88e0-0a50f535f0d3"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Paint Cliff",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1024.0,
+         "y": 0.0,
+         "z": 1024.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "a4159050-7e6d-9d43-acc3-4b4ef23e7585"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 106.0
+       },
+       "layer": 7,
+       "weight_map": {
+        "uid": "be1def9a-87ba-e24a-b1bd-a7d8d19fae67"
+       },
+       "size": {
+        "x": 2048.0,
+        "y": 2048.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "dec81a03-3743-d540-9564-e3caedd8f758",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "dec81a03-3743-d540-9564-e3caedd8f758"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Paint Snow",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1024.0,
+         "y": 0.0,
+         "z": 1024.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "a4159050-7e6d-9d43-acc3-4b4ef23e7585"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 107.0
+       },
+       "layer": 8,
+       "weight_map": {
+        "uid": "124f153c-6759-ef45-91ea-7eee823ae884"
+       },
+       "size": {
+        "x": 2048.0,
+        "y": 2048.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "c62fe0dc-09d6-e443-bbe3-26bf516d5340",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "c62fe0dc-09d6-e443-bbe3-26bf516d5340"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Paint Forest Floor",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1024.0,
+         "y": 0.0,
+         "z": 1024.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "a4159050-7e6d-9d43-acc3-4b4ef23e7585"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 2009.0
+       },
+       "layer": 9,
+       "weight_map": {
+        "uid": "fab311aa-d9ea-024e-b0f8-f00283ee1264"
+       },
+       "size": {
+        "x": 2048.0,
+        "y": 2048.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "uid": "93e608ec-68db-2941-b4e4-8ff62c740dae",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "93e608ec-68db-2941-b4e4-8ff62c740dae"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Lake",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1176.0,
+         "y": 0.0,
+         "z": 408.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": -0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 37.0,
+         "y": 1.0,
+         "z": 25.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "nil"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_model_component": true,
+      "model_component": {
+       "enabled": true,
+       "static": true,
+       "casts_shadow": false,
+       "receive_decals": 0,
+       "post_process_mask": 0,
+       "model": {
+        "lods": [
+         {
+          "uid": "d9fdfd2a-f890-a85c-917c-e284c810063d"
+         }
+        ],
+        "materials": [
+         {
+          "uid": "27f9cc36-6f42-9746-a71c-449d7fc032e6"
+         }
+        ],
+        "material_instances": [],
+        "lod_override_enabled": false,
+        "lod_override_level": 0,
+        "lod_selection_bias": 0.0,
+        "lod_transition_time": {
+         "count": 0.0
+        },
+        "cull_screen_size": 0.004999999888241291
+       },
+       "sort_priority": 0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "uid": "037d1b6c-5c54-0a42-a0d7-fe67c117d292",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "037d1b6c-5c54-0a42-a0d7-fe67c117d292"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Lake Reflections",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 1176.0,
+         "y": 3.0,
+         "z": 408.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": -0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "nil"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_reflection_probe_component": true,
+      "reflection_probe_component": {
+       "probe": {
+        "type": 1,
+        "method": 1,
+        "intensity": 1.0,
+        "sphere_data": {
+         "range": 370.0
+        }
+       },
+       "update_mode": 1,
+       "update_interval": 0.0,
+       "faces_per_frame": 1,
+       "apply_prefilter": true,
+       "resolution": 5,
+       "capture_sky": true,
+       "capture_shadows": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "uid": "31fce082-3752-aa44-9b55-e52184f26725",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "31fce082-3752-aa44-9b55-e52184f26725"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Wind",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": -0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "nil"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_wind_component": true,
+      "wind_component": {
+       "direction": 35.0,
+       "speed": 5.0,
+       "gust_strength": 0.6000000238418579,
+       "gust_size": 30.0,
+       "turbulence": 0.6000000238418579
+      },
+      "has_script_component": true,
+      "script_component": {
+       "script_components": [
+        {
+         "type": "WindCycle",
+         "@slot": "53956fee-3141-544f-98ee-25c002297102"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "uid": "9c361423-d075-924b-b870-1af1df8926ca",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "9c361423-d075-924b-b870-1af1df8926ca"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Far Range",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": -3072.0,
+         "y": 0.0,
+         "z": -3072.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": -0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "nil"
+       },
+       "children": [
+        {
+         "uid": "cfe5b2ca-c1e5-a342-a06b-744ab8fd6120"
+        },
+        {
+         "uid": "2c29a0a0-bee2-7b47-b4d2-f3a71852bda1"
+        },
+        {
+         "uid": "6e85283f-327c-7942-a945-312ab0ce1629"
+        },
+        {
+         "uid": "edfbf8ef-9077-6449-bcf9-20c7837f824a"
+        },
+        {
+         "uid": "9ae8fb1c-d85b-8b40-9f4a-dce0d8ae3ce5"
+        },
+        {
+         "uid": "d4f6a456-bd69-154f-a4c8-a8080806b837"
+        },
+        {
+         "uid": "fdb93139-5df6-5944-9f10-3dccd94bd97d"
+        },
+        {
+         "uid": "dfd528c5-f883-0945-aa99-dd81f01f4fb2"
+        },
+        {
+         "uid": "24034c95-0ce4-c54d-9a2a-336d7628aa80"
+        }
+       ],
+       "active": true
+      },
+      "has_terrain_component": true,
+      "terrain_component": {
+       "layout": {
+        "sample_spacing": 8.0,
+        "tile_quads": 256,
+        "tiles_x": 4,
+        "tiles_z": 4,
+        "height_min": -134.0,
+        "height_max": 2566.0
+       },
+       "material": {
+        "uid": "8832214a-fb2e-5e4b-842b-86d9de48ad5d"
+       },
+       "patch_quads": 32,
+       "detail_distance": 400.0,
+       "casts_shadows": true,
+       "collision": false,
+       "physics_material": {
+        "uid": "nil"
+       },
+       "bake_key": "94eed89127932464",
+       "layers": [
+        {
+         "name": "Meadow",
+         "albedo": {
+          "uid": "8e4b917a-2959-c348-8990-0d160b1096ad"
+         },
+         "normal": {
+          "uid": "e87ef923-3eaf-a740-ac1f-f6819559eef3"
+         },
+         "size": 4.0,
+         "roughness": 0.9200000166893005,
+         "normal_strength": 1.0,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 0.0,
+         "break_up_tiling": true,
+         "far_size": 14.0,
+         "far_distance": 160.0
+        },
+        {
+         "name": "Alpine Grass",
+         "albedo": {
+          "uid": "40e31796-2176-6946-b7bf-69637e436479"
+         },
+         "normal": {
+          "uid": "daaecaa8-0ac9-7c4e-876d-da4b7a2d5821"
+         },
+         "size": 6.0,
+         "roughness": 0.8999999761581421,
+         "normal_strength": 1.0,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 35.0,
+         "break_up_tiling": true,
+         "far_size": 18.0,
+         "far_distance": 160.0
+        },
+        {
+         "name": "Grassy Rock",
+         "albedo": {
+          "uid": "f751be6f-79c4-3642-849e-0dcab1401f37"
+         },
+         "normal": {
+          "uid": "a61a5a5e-fc22-4e48-8a84-88f275c3ffea"
+         },
+         "size": 8.0,
+         "roughness": 0.8500000238418579,
+         "normal_strength": 1.100000023841858,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 70.0,
+         "break_up_tiling": true,
+         "far_size": 48.0,
+         "far_distance": 240.0
+        },
+        {
+         "name": "Dirt",
+         "albedo": {
+          "uid": "c992bd59-c296-5f40-bbc8-c9b1a42f553f"
+         },
+         "normal": {
+          "uid": "85a75915-209e-d141-8319-5dd55d364fba"
+         },
+         "size": 2.5,
+         "roughness": 0.8999999761581421,
+         "normal_strength": 1.0,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 15.0,
+         "break_up_tiling": false,
+         "far_size": 8.0,
+         "far_distance": 160.0
+        },
+        {
+         "name": "Gravel",
+         "albedo": {
+          "uid": "561c495b-c410-b74e-95c6-8ed36ec82165"
+         },
+         "normal": {
+          "uid": "43df8b19-7f53-fb44-83af-0051d62e7d89"
+         },
+         "size": 2.5,
+         "roughness": 0.8799999952316284,
+         "normal_strength": 1.2000000476837159,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 50.0,
+         "break_up_tiling": false,
+         "far_size": 8.0,
+         "far_distance": 160.0
+        },
+        {
+         "name": "Shore Sand",
+         "albedo": {
+          "uid": "4d8dcb57-2b22-4042-813e-feb1b3e31d37"
+         },
+         "normal": {
+          "uid": "f606bef0-918a-a747-842e-eff8ea02b789"
+         },
+         "size": 3.0,
+         "roughness": 0.800000011920929,
+         "normal_strength": 0.8999999761581421,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 25.0,
+         "break_up_tiling": false,
+         "far_size": 0.0,
+         "far_distance": 160.0
+        },
+        {
+         "name": "Scree",
+         "albedo": {
+          "uid": "b42bd826-cee5-ad4c-b89e-a033b600be6b"
+         },
+         "normal": {
+          "uid": "2c5455bc-b1f5-c440-8ed0-985812f193eb"
+         },
+         "size": 8.0,
+         "roughness": 0.8500000238418579,
+         "normal_strength": 1.2000000476837159,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 80.0,
+         "break_up_tiling": true,
+         "far_size": 48.0,
+         "far_distance": 240.0
+        },
+        {
+         "name": "Cliff",
+         "albedo": {
+          "uid": "ed882690-b9db-8b4a-90a5-fe2fa4262666"
+         },
+         "normal": {
+          "uid": "70b22b25-3917-2a47-82c5-8b0184be6c37"
+         },
+         "size": 16.0,
+         "roughness": 0.800000011920929,
+         "normal_strength": 1.2999999523162842,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 0.0,
+         "break_up_tiling": true,
+         "far_size": 112.0,
+         "far_distance": 400.0
+        },
+        {
+         "name": "Snow",
+         "albedo": {
+          "uid": "51d72ea0-b8af-3447-a09d-bf50b9be34fc"
+         },
+         "normal": {
+          "uid": "d82d6b88-42b3-3b42-950e-5d50a032f477"
+         },
+         "size": 10.0,
+         "roughness": 0.550000011920929,
+         "normal_strength": 0.800000011920929,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 40.0,
+         "break_up_tiling": false,
+         "far_size": 40.0,
+         "far_distance": 240.0
+        },
+        {
+         "name": "Forest Floor",
+         "albedo": {
+          "uid": "c52bb901-223e-ea42-bd82-5f6affd34b62"
+         },
+         "normal": {
+          "uid": "01c5583b-1354-474d-9fc4-92577543a40e"
+         },
+         "size": 3.0,
+         "roughness": 0.9200000166893005,
+         "normal_strength": 1.0,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 60.0,
+         "break_up_tiling": true,
+         "far_size": 10.0,
+         "far_distance": 160.0
+        },
+        {
+         "name": "Conifer Canopy",
+         "albedo": {
+          "uid": "5db92f65-9c27-4149-b51b-9f429b115cce"
+         },
+         "normal": {
+          "uid": "4027c3d5-3357-7542-b2d3-906f7545f979"
+         },
+         "size": 40.0,
+         "roughness": 0.949999988079071,
+         "normal_strength": 1.399999976158142,
+         "physics": {
+          "uid": "nil"
+         },
+         "rotation": 20.0,
+         "break_up_tiling": true,
+         "far_size": 0.0,
+         "far_distance": 400.0
+        }
+       ]
+      },
+      "has_foliage_component": true,
+      "foliage_component": {
+       "types": [
+        {
+         "uid": "0e1bd15d-a23c-a546-9bd2-bd16c20961b4"
+        },
+        {
+         "uid": "655db254-0996-304b-8fbf-fe3dd0044ca8"
+        },
+        {
+         "uid": "f0a8e197-14ae-2c42-b060-5a08d9de3ae1"
+        },
+        {
+         "uid": "c74e79d5-ed1e-2540-bad0-ff303981188d"
+        },
+        {
+         "uid": "10c5f8f3-955b-3248-95a5-1dd4606a428a"
+        },
+        {
+         "uid": "2aba4bcb-b758-584b-816b-1ec124fe0108"
+        }
+       ],
+       "instances": {
+        "uid": "b48381a4-9ed4-684f-88ef-244f099d090c"
+       },
+       "density_scale": 1.0,
+       "distance_scale": 1.0,
+       "casts_shadows": true,
+       "placement_rules": [
+        {
+         "type": {
+          "uid": "0e1bd15d-a23c-a546-9bd2-bd16c20961b4"
+         },
+         "mode": 0,
+         "layer": 10,
+         "every_layer": false,
+         "density": 0.6000000238418579,
+         "slope": {
+          "min": 0.0,
+          "max": 46.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 900.0
+         },
+         "cluster_size": 0.0,
+         "cluster_cover": 1.0,
+         "outside_clusters": false,
+         "seed": 202
+        },
+        {
+         "type": {
+          "uid": "655db254-0996-304b-8fbf-fe3dd0044ca8"
+         },
+         "mode": 0,
+         "layer": 10,
+         "every_layer": false,
+         "density": 0.6000000238418579,
+         "slope": {
+          "min": 0.0,
+          "max": 46.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 900.0
+         },
+         "cluster_size": 0.0,
+         "cluster_cover": 1.0,
+         "outside_clusters": false,
+         "seed": 202
+        },
+        {
+         "type": {
+          "uid": "f0a8e197-14ae-2c42-b060-5a08d9de3ae1"
+         },
+         "mode": 0,
+         "layer": 10,
+         "every_layer": false,
+         "density": 0.6000000238418579,
+         "slope": {
+          "min": 0.0,
+          "max": 46.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 900.0
+         },
+         "cluster_size": 0.0,
+         "cluster_cover": 1.0,
+         "outside_clusters": false,
+         "seed": 202
+        },
+        {
+         "type": {
+          "uid": "c74e79d5-ed1e-2540-bad0-ff303981188d"
+         },
+         "mode": 0,
+         "layer": 10,
+         "every_layer": false,
+         "density": 0.6000000238418579,
+         "slope": {
+          "min": 0.0,
+          "max": 46.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 900.0
+         },
+         "cluster_size": 0.0,
+         "cluster_cover": 1.0,
+         "outside_clusters": false,
+         "seed": 202
+        },
+        {
+         "type": {
+          "uid": "10c5f8f3-955b-3248-95a5-1dd4606a428a"
+         },
+         "mode": 0,
+         "layer": 10,
+         "every_layer": false,
+         "density": 0.6000000238418579,
+         "slope": {
+          "min": 0.0,
+          "max": 46.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 900.0
+         },
+         "cluster_size": 0.0,
+         "cluster_cover": 1.0,
+         "outside_clusters": false,
+         "seed": 202
+        },
+        {
+         "type": {
+          "uid": "2aba4bcb-b758-584b-816b-1ec124fe0108"
+         },
+         "mode": 0,
+         "layer": 10,
+         "every_layer": false,
+         "density": 0.6000000238418579,
+         "slope": {
+          "min": 0.0,
+          "max": 46.0
+         },
+         "height": {
+          "min": 0.6000000238418579,
+          "max": 900.0
+         },
+         "cluster_size": 0.0,
+         "cluster_cover": 1.0,
+         "outside_clusters": false,
+         "seed": 202
+        }
+       ],
+       "bodies_bend_plants": true,
+       "plants_collide": true
+      }
+     }
+    },
+    {
+     "uid": "cfe5b2ca-c1e5-a342-a06b-744ab8fd6120",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "cfe5b2ca-c1e5-a342-a06b-744ab8fd6120"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Far Heights",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 4096.0,
+         "y": 0.0,
+         "z": 4096.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "9c361423-d075-924b-b870-1af1df8926ca"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_heightmap_component": true,
+      "terrain_heightmap_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 0.0
+       },
+       "heightmap": {
+        "uid": "573cff23-99ad-0b4c-a773-61175ffa6342"
+       },
+       "size": {
+        "x": 8192.0,
+        "y": 8192.0
+       },
+       "height_offset": -134.0,
+       "height_scale": 2700.0,
+       "blend": 0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "2c29a0a0-bee2-7b47-b4d2-f3a71852bda1",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "2c29a0a0-bee2-7b47-b4d2-f3a71852bda1"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Valley Hole",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 4096.0,
+         "y": 0.0,
+         "z": 4096.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "9c361423-d075-924b-b870-1af1df8926ca"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_hole_component": true,
+      "terrain_hole_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 50.0
+       },
+       "size": {
+        "x": 2032.0,
+        "y": 2032.0
+       },
+       "mask": {
+        "uid": "nil"
+       }
+      }
+     }
+    },
+    {
+     "uid": "6e85283f-327c-7942-a945-312ab0ce1629",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "6e85283f-327c-7942-a945-312ab0ce1629"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Far Paint Alpine Grass",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 4096.0,
+         "y": 0.0,
+         "z": 4096.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "9c361423-d075-924b-b870-1af1df8926ca"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 100.0
+       },
+       "layer": 1,
+       "weight_map": {
+        "uid": "91567f83-3e16-0f4a-8eee-234939ffa3f6"
+       },
+       "size": {
+        "x": 8192.0,
+        "y": 8192.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "edfbf8ef-9077-6449-bcf9-20c7837f824a",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "edfbf8ef-9077-6449-bcf9-20c7837f824a"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Far Paint Grassy Rock",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 4096.0,
+         "y": 0.0,
+         "z": 4096.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "9c361423-d075-924b-b870-1af1df8926ca"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 101.0
+       },
+       "layer": 2,
+       "weight_map": {
+        "uid": "40ad0d4d-5c31-6e46-a262-6fd3b1567227"
+       },
+       "size": {
+        "x": 8192.0,
+        "y": 8192.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "9ae8fb1c-d85b-8b40-9f4a-dce0d8ae3ce5",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "9ae8fb1c-d85b-8b40-9f4a-dce0d8ae3ce5"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Far Paint Gravel",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 4096.0,
+         "y": 0.0,
+         "z": 4096.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "9c361423-d075-924b-b870-1af1df8926ca"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 102.0
+       },
+       "layer": 4,
+       "weight_map": {
+        "uid": "774bdcd3-6181-1e45-90d4-6551156edb62"
+       },
+       "size": {
+        "x": 8192.0,
+        "y": 8192.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "d4f6a456-bd69-154f-a4c8-a8080806b837",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "d4f6a456-bd69-154f-a4c8-a8080806b837"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Far Paint Scree",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 4096.0,
+         "y": 0.0,
+         "z": 4096.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "9c361423-d075-924b-b870-1af1df8926ca"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 103.0
+       },
+       "layer": 6,
+       "weight_map": {
+        "uid": "59287615-a852-c14d-a89a-b3df2550df47"
+       },
+       "size": {
+        "x": 8192.0,
+        "y": 8192.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "fdb93139-5df6-5944-9f10-3dccd94bd97d",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "fdb93139-5df6-5944-9f10-3dccd94bd97d"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Far Paint Cliff",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 4096.0,
+         "y": 0.0,
+         "z": 4096.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "9c361423-d075-924b-b870-1af1df8926ca"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 104.0
+       },
+       "layer": 7,
+       "weight_map": {
+        "uid": "ec65f03d-877b-7e4d-813e-dbc87365117b"
+       },
+       "size": {
+        "x": 8192.0,
+        "y": 8192.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "dfd528c5-f883-0945-aa99-dd81f01f4fb2",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "dfd528c5-f883-0945-aa99-dd81f01f4fb2"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Far Paint Snow",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 4096.0,
+         "y": 0.0,
+         "z": 4096.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "9c361423-d075-924b-b870-1af1df8926ca"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 105.0
+       },
+       "layer": 8,
+       "weight_map": {
+        "uid": "0c09d304-81b6-844c-8b5f-8903cd0de482"
+       },
+       "size": {
+        "x": 8192.0,
+        "y": 8192.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    },
+    {
+     "uid": "24034c95-0ce4-c54d-9a2a-336d7628aa80",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "24034c95-0ce4-c54d-9a2a-336d7628aa80"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "Far Paint Conifer Canopy",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 4096.0,
+         "y": 0.0,
+         "z": 4096.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "9c361423-d075-924b-b870-1af1df8926ca"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_terrain_paint_component": true,
+      "terrain_paint_component": {
+       "modifier": {
+        "enabled": true,
+        "order": 106.0
+       },
+       "layer": 10,
+       "weight_map": {
+        "uid": "7ce7c4b5-3ca0-d346-b5c2-11f071ecf589"
+       },
+       "size": {
+        "x": 8192.0,
+        "y": 8192.0
+       },
+       "strength": 1.0,
+       "falloff": 0.0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "uid": "e5d3d932-db0b-f940-a30d-01c0528a898f",
+     "components": {
+      "has_id_component": true,
+      "id_component": {
+       "id": "e5d3d932-db0b-f940-a30d-01c0528a898f"
+      },
+      "has_tag_component": true,
+      "tag_component": {
+       "name": "HUD",
+       "tag": ""
+      },
+      "has_layer_component": true,
+      "layer_component": {
+       "layers": {
+        "mask": 1
+       }
+      },
+      "has_transform_component": true,
+      "transform_component": {
+       "local_transform": {
+        "position": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        },
+        "rotation_euler": {
+         "x": 0.0,
+         "y": -0.0,
+         "z": 0.0
+        },
+        "scale": {
+         "x": 1.0,
+         "y": 1.0,
+         "z": 1.0
+        },
+        "skew": {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       },
+       "parent": {
+        "uid": "nil"
+       },
+       "children": [],
+       "active": true
+      },
+      "has_ui_document_component": true,
+      "ui_document_component": {
+       "enabled": true,
+       "asset": {
+        "uid": "d627fdc1-4cb0-6f40-919a-0b6231109b60"
+       },
+       "render_mode": 0,
+       "sort_order": 0,
+       "size": {
+        "width": 512,
+        "height": 512
+       },
+       "pixels_per_world_unit": 100.0
+      },
+      "has_script_component": true,
+      "script_component": {
+       "script_components": [
+        {
+         "type": "ValleyHud",
+         "@slot": "e4cb8c7c-1917-ae47-af72-499c896a1e21",
+         "hudEntity": {
+          "flags": 2,
+          "uid": "e5d3d932-db0b-f940-a30d-01c0528a898f"
+         },
+         "cameraEntity": {
+          "flags": 2,
+          "uid": "34d42b94-81f5-8745-a60e-33daff8bb7c1"
+         },
+         "sunEntity": {
+          "flags": 2,
+          "uid": "eaf59a8e-d5da-c347-b77a-2b9ab91da61b"
+         },
+         "windEntity": {
+          "flags": 2,
+          "uid": "31fce082-3752-aa44-9b55-e52184f26725"
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

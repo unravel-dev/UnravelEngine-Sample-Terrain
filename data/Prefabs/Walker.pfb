@@ -1,0 +1,130 @@
+{
+ "version": 1,
+ "statements": {
+  "overrides": [],
+  "removed_entities": [],
+  "removed_instances": []
+ },
+ "entities": [
+  {
+   "prefab_uid": "400c8d43-3cb8-214f-acf6-f797f8ed7b10",
+   "uid": "f7afeeb2-4737-cf45-9610-39d9b2433b30",
+   "components": {
+    "has_id_component": true,
+    "id_component": {
+     "id": "f7afeeb2-4737-cf45-9610-39d9b2433b30"
+    },
+    "has_tag_component": true,
+    "tag_component": {
+     "name": "Walker",
+     "tag": ""
+    },
+    "has_layer_component": true,
+    "layer_component": {
+     "layers": {
+      "mask": 1
+     }
+    },
+    "has_prefab_id_component": true,
+    "prefab_id_component": {
+     "id": "400c8d43-3cb8-214f-acf6-f797f8ed7b10",
+     "document": "87ddeedf-df93-a148-be58-345079916739"
+    },
+    "has_transform_component": true,
+    "transform_component": {
+     "local_transform": {
+      "position": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "rotation_euler": {
+       "x": 0.0,
+       "y": -0.0,
+       "z": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0,
+       "z": 1.0
+      },
+      "skew": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      }
+     },
+     "parent": {
+      "prefab_uid": "nil",
+      "uid": "nil"
+     },
+     "children": [],
+     "active": true
+    },
+    "has_physics_component": true,
+    "physics_component": {
+     "is_using_gravity": false,
+     "body_type": 1,
+     "is_sensor": false,
+     "is_autoscaled": true,
+     "sensor_events": true,
+     "collision_events": true,
+     "sensor_exit_on_destroy": true,
+     "collision_exit_on_destroy": false,
+     "mass": 1.0,
+     "include_layers": {
+      "mask": -1
+     },
+     "exclude_layers": {
+      "mask": 0
+     },
+     "freeze_position": {
+      "x": false,
+      "y": false,
+      "z": false
+     },
+     "freeze_rotation": {
+      "x": false,
+      "y": false,
+      "z": false
+     },
+     "material": {
+      "uid": "nil"
+     },
+     "shapes": [
+      {
+       "shape": {
+        "index": 2,
+        "data": {
+         "center": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "radius": 0.3499999940395355,
+         "length": 1.100000023841858,
+         "rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         }
+        }
+       }
+      }
+     ],
+     "gravity_scale": 1.0,
+     "linear_damping": 0.0,
+     "angular_damping": 0.0,
+     "is_continuous": false,
+     "can_sleep": true,
+     "surface_velocity": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "interpolate": false
+    }
+   }
+  }
+ ]
+}

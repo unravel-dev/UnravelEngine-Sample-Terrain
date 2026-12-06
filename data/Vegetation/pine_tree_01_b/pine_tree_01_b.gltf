@@ -1,0 +1,551 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "trees_tools light tree builder"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "pine_tree_01_b",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0,
+     "mode": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1,
+     "mode": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 2,
+     "mode": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 12,
+      "NORMAL": 13,
+      "TEXCOORD_0": 14
+     },
+     "indices": 15,
+     "material": 3,
+     "mode": 4
+    }
+   ],
+   "name": "pine_tree_01_b"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.03999999910593033
+    },
+    "KHR_materials_ior": {
+     "ior": 1.4500000476837158
+    }
+   },
+   "name": "pine_tree_01_bark",
+   "normalTexture": {
+    "extensions": {
+     "KHR_texture_transform": {
+      "offset": [
+       0,
+       0.9000000655651093
+      ],
+      "scale": [
+       1.2000000476837158,
+       0.09999993443489075
+      ]
+     }
+    },
+    "index": 2
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        0.9000000655651093
+       ],
+       "scale": [
+        1.2000000476837158,
+        0.09999993443489075
+       ]
+      }
+     },
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        0.9000000655651093
+       ],
+       "scale": [
+        1.2000000476837158,
+        0.09999993443489075
+       ]
+      }
+     },
+     "index": 1
+    }
+   }
+  },
+  {
+   "doubleSided": true,
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.4000000059604645
+    },
+    "KHR_materials_ior": {
+     "ior": 1.4500000476837158
+    }
+   },
+   "name": "pine_tree_01_trunk_b",
+   "normalTexture": {
+    "index": 5
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 3
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 4
+    }
+   }
+  },
+  {
+   "doubleSided": true,
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.03999999910593033
+    },
+    "KHR_materials_ior": {
+     "ior": 1.4500000476837158
+    }
+   },
+   "name": "pine_tree_01_dead_branches",
+   "normalTexture": {
+    "index": 8
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 6
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 7
+    }
+   }
+  },
+  {
+   "doubleSided": true,
+   "extensions": {
+    "KHR_materials_specular": {
+     "specularFactor": 0.019999999552965164
+    },
+    "KHR_materials_ior": {
+     "ior": 1.4500000476837158
+    }
+   },
+   "name": "pine_tree_01_twig",
+   "normalTexture": {
+    "index": 11
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 9
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 10
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  },
+  {
+   "source": 1,
+   "sampler": 0
+  },
+  {
+   "source": 2,
+   "sampler": 0
+  },
+  {
+   "source": 3,
+   "sampler": 0
+  },
+  {
+   "source": 4,
+   "sampler": 0
+  },
+  {
+   "source": 5,
+   "sampler": 0
+  },
+  {
+   "source": 0,
+   "sampler": 0
+  },
+  {
+   "source": 1,
+   "sampler": 0
+  },
+  {
+   "source": 2,
+   "sampler": 0
+  },
+  {
+   "source": 6,
+   "sampler": 0
+  },
+  {
+   "source": 7,
+   "sampler": 0
+  },
+  {
+   "source": 8,
+   "sampler": 0
+  }
+ ],
+ "images": [
+  {
+   "name": "pine_tree_01_bark_diff",
+   "uri": "textures/pine_tree_01_bark_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "pine_tree_01_bark_rough",
+   "uri": "textures/pine_tree_01_bark_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "pine_tree_01_bark_nor_gl",
+   "uri": "textures/pine_tree_01_bark_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "pine_tree_01_trunk_b_diff",
+   "uri": "textures/pine_tree_01_trunk_b_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "pine_tree_01_trunk_b_rough",
+   "uri": "textures/pine_tree_01_trunk_b_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "pine_tree_01_trunk_b_nor_gl",
+   "uri": "textures/pine_tree_01_trunk_b_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "pine_tree_01_twig_diff",
+   "uri": "textures/pine_tree_01_twig_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "pine_tree_01_twig_rough",
+   "uri": "textures/pine_tree_01_twig_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "pine_tree_01_twig_nor_gl",
+   "uri": "textures/pine_tree_01_twig_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 3290,
+   "type": "VEC3",
+   "min": [
+    -2.7978854179382324,
+    4.810367584228516,
+    -2.8349990844726562
+   ],
+   "max": [
+    2.9649689197540283,
+    14.22915267944336,
+    3.583156108856201
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 3290,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 3290,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 14283,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 2023,
+   "type": "VEC3",
+   "min": [
+    -0.6158594489097595,
+    0.0,
+    -0.6277157068252563
+   ],
+   "max": [
+    0.6161425113677979,
+    12.522526741027832,
+    0.6277157068252563
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 2023,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 2023,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 10497,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 592,
+   "type": "VEC3",
+   "min": [
+    -0.8071092367172241,
+    1.8581312894821167,
+    -1.0493031740188599
+   ],
+   "max": [
+    0.7134262323379517,
+    5.909511089324951,
+    0.9731364250183105
+   ]
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 592,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 592,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 2100,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 12,
+   "componentType": 5126,
+   "count": 102247,
+   "type": "VEC3",
+   "min": [
+    -3.574369430541992,
+    4.646410942077637,
+    -3.448435068130493
+   ],
+   "max": [
+    3.644300699234009,
+    14.88920783996582,
+    4.125046253204346
+   ]
+  },
+  {
+   "bufferView": 13,
+   "componentType": 5126,
+   "count": 102247,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 14,
+   "componentType": 5126,
+   "count": 102247,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 15,
+   "componentType": 5125,
+   "count": 162642,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 39480,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 39480,
+   "byteLength": 39480,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 78960,
+   "byteLength": 26320,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 105280,
+   "byteLength": 28566,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 133848,
+   "byteLength": 24276,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 158124,
+   "byteLength": 24276,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 182400,
+   "byteLength": 16184,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 198584,
+   "byteLength": 20994,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 219580,
+   "byteLength": 7104,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 226684,
+   "byteLength": 7104,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 233788,
+   "byteLength": 4736,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 238524,
+   "byteLength": 4200,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 242724,
+   "byteLength": 1226964,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1469688,
+   "byteLength": 1226964,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 2696652,
+   "byteLength": 817976,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 3514628,
+   "byteLength": 650568,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "pine_tree_01_b.bin",
+   "byteLength": 4165196
+  }
+ ],
+ "extensionsUsed": [
+  "KHR_materials_ior",
+  "KHR_materials_specular",
+  "KHR_texture_transform"
+ ]
+}

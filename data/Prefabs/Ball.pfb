@@ -1,0 +1,153 @@
+{
+ "version": 1,
+ "statements": {
+  "overrides": [],
+  "removed_entities": [],
+  "removed_instances": []
+ },
+ "entities": [
+  {
+   "prefab_uid": "7eca0671-1a5e-4e49-bc38-def1dc5de10a",
+   "uid": "a90521ce-d40f-8a4e-9aba-20afd78f8d6f",
+   "components": {
+    "has_id_component": true,
+    "id_component": {
+     "id": "a90521ce-d40f-8a4e-9aba-20afd78f8d6f"
+    },
+    "has_tag_component": true,
+    "tag_component": {
+     "name": "Ball",
+     "tag": ""
+    },
+    "has_layer_component": true,
+    "layer_component": {
+     "layers": {
+      "mask": 1
+     }
+    },
+    "has_prefab_id_component": true,
+    "prefab_id_component": {
+     "id": "7eca0671-1a5e-4e49-bc38-def1dc5de10a",
+     "document": "3adf11b0-49d8-3944-add2-c9641bdec9a5"
+    },
+    "has_transform_component": true,
+    "transform_component": {
+     "local_transform": {
+      "position": {
+       "x": 0.0,
+       "y": 0.9961249828338623,
+       "z": 0.0
+      },
+      "rotation_euler": {
+       "x": 0.0,
+       "y": -0.0,
+       "z": 0.0
+      },
+      "scale": {
+       "x": 0.800000011920929,
+       "y": 0.800000011920929,
+       "z": 0.800000011920929
+      },
+      "skew": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      }
+     },
+     "parent": {
+      "prefab_uid": "nil",
+      "uid": "nil"
+     },
+     "children": [],
+     "active": true
+    },
+    "has_model_component": true,
+    "model_component": {
+     "enabled": true,
+     "static": false,
+     "casts_shadow": true,
+     "receive_decals": 0,
+     "post_process_mask": 0,
+     "model": {
+      "lods": [
+       {
+        "uid": "7f28e18d-863e-c05b-b805-c0dbaf9f530d"
+       }
+      ],
+      "materials": [
+       {
+        "uid": "c9c77de7-839f-7849-bba7-436eff13b5ee"
+       }
+      ],
+      "material_instances": [],
+      "lod_override_enabled": false,
+      "lod_override_level": 0,
+      "lod_selection_bias": 0.0,
+      "lod_transition_time": {
+       "count": 0.0
+      },
+      "cull_screen_size": 0.004999999888241291
+     },
+     "sort_priority": 0
+    },
+    "has_physics_component": true,
+    "physics_component": {
+     "is_using_gravity": true,
+     "body_type": 2,
+     "is_sensor": false,
+     "is_autoscaled": true,
+     "sensor_events": true,
+     "collision_events": true,
+     "sensor_exit_on_destroy": true,
+     "collision_exit_on_destroy": false,
+     "mass": 30.0,
+     "include_layers": {
+      "mask": -1
+     },
+     "exclude_layers": {
+      "mask": 0
+     },
+     "freeze_position": {
+      "x": false,
+      "y": false,
+      "z": false
+     },
+     "freeze_rotation": {
+      "x": false,
+      "y": false,
+      "z": false
+     },
+     "material": {
+      "uid": "nil"
+     },
+     "shapes": [
+      {
+       "shape": {
+        "index": 1,
+        "data": {
+         "center": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "radius": 0.5
+        }
+       }
+      }
+     ],
+     "gravity_scale": 1.0,
+     "linear_damping": 0.0,
+     "angular_damping": 0.0,
+     "is_continuous": false,
+     "can_sleep": true,
+     "surface_velocity": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "interpolate": false
+    }
+   }
+  }
+ ]
+}

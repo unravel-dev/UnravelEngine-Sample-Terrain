@@ -1,0 +1,160 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "trees_tools light tree builder"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "rock_09",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0,
+     "mode": 4
+    }
+   ],
+   "name": "rock_09"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "rock_09",
+   "normalTexture": {
+    "index": 2
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  },
+  {
+   "source": 1,
+   "sampler": 0
+  },
+  {
+   "source": 2,
+   "sampler": 0
+  }
+ ],
+ "images": [
+  {
+   "name": "rock_09_diff",
+   "uri": "textures/rock_09_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "rock_09_rough",
+   "uri": "textures/rock_09_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "rock_09_nor_gl",
+   "uri": "textures/rock_09_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 359,
+   "type": "VEC3",
+   "min": [
+    -0.03685648739337921,
+    0.0,
+    -0.07179556041955948
+   ],
+   "max": [
+    0.03613313287496567,
+    0.032358426600694656,
+    0.06997385621070862
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 359,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 359,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 1500,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 4308,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4308,
+   "byteLength": 4308,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 8616,
+   "byteLength": 2872,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 11488,
+   "byteLength": 3000,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "rock_09.bin",
+   "byteLength": 14488
+  }
+ ]
+}

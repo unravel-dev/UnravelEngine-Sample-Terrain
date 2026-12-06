@@ -1,0 +1,34 @@
+<html>
+<head>
+    <title>Highland Valley HUD</title>
+    <link type="text/rcss" href="engine:/data/ui/rml.rcss"/>
+    <link type="text/rcss" href="app:/data/UI/valley_hud.rcss"/>
+</head>
+<!--
+    ValleyHud (Scripts/ValleyHud.cs) fills mode, ground, fps and result, and takes clicks on the buttons: the controls
+    on phones and in the browser.
+-->
+<body>
+    <div id="panel">
+        <div id="header">
+            <div id="brand">UNRAVEL ENGINE &#183; HIGHLAND VALLEY</div>
+            <div id="fps">60 fps</div>
+        </div>
+        <div id="mode">Touring the valley</div>
+        <div id="ground"></div>
+        <div id="controls">
+            <button id="tour" class="nav">Tour</button>
+            <button id="fly" class="nav">Fly</button>
+            <button id="walk" class="nav">Walk</button>
+            <button id="next" class="nav">Next View</button>
+            <button id="day" class="nav">Pass Day</button>
+            <button id="evening" class="nav">Evening</button>
+            <button id="balls" class="nav">Roll Balls</button>
+            <button id="wind" class="nav">Wind: Breeze</button>
+            <button id="benchmark" class="nav wide">Benchmark</button>
+        </div>
+        <div id="result"></div>
+        <div id="keys">1 tour &#183; 2 fly &#183; 3 walk &#183; 4 roll balls &#183; 5 wind &#183; 6 evening &#183; N next view &#183; T day &#183; R sun back &#183; B benchmark</div>
+    </div>
+</body>
+</html>

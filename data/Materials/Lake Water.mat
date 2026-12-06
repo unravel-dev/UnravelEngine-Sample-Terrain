@@ -1,0 +1,350 @@
+{
+ "material": {
+  "polymorphic_id": 2147483649,
+  "polymorphic_name": "graph_material",
+  "ptr_wrapper": {
+   "id": 2147483649,
+   "data": {
+    "base_type": {
+     "cull_type": 2
+    },
+    "graph": {
+     "version": 1,
+     "nodes": [
+      {
+       "id": "output",
+       "type": "surface_output",
+       "position": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "inputs": [
+        {
+         "pin": "base_color",
+         "link": "body",
+         "value": [
+          0.0
+         ]
+        },
+        {
+         "pin": "metallic",
+         "link": "",
+         "value": [
+          0.0
+         ]
+        },
+        {
+         "pin": "roughness",
+         "link": "waves_roughness",
+         "value": [
+          0.0
+         ]
+        },
+        {
+         "pin": "normal",
+         "link": "waves_normal",
+         "value": [
+          0.0
+         ]
+        },
+        {
+         "pin": "opacity_mask",
+         "link": "cover",
+         "value": [
+          0.0
+         ]
+        },
+        {
+         "pin": "refraction",
+         "link": "",
+         "value": [
+          1.3300000429153443
+         ]
+        }
+       ],
+       "settings": [
+        {
+         "name": "blend_mode",
+         "value": "translucent"
+        },
+        {
+         "name": "preserve_specular",
+         "value": "on"
+        },
+        {
+         "name": "gi_reflections",
+         "value": "on"
+        }
+       ]
+      },
+      {
+       "id": "clock",
+       "type": "time",
+       "position": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "inputs": [],
+       "settings": []
+      },
+      {
+       "id": "wind",
+       "type": "vector3",
+       "position": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "inputs": [
+        {
+         "pin": "value",
+         "link": "",
+         "value": [
+          0.699999988079071,
+          0.6000000238418579,
+          0.03999999910593033
+         ]
+        }
+       ],
+       "settings": []
+      },
+      {
+       "id": "waves",
+       "type": "custom",
+       "position": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "inputs": [
+        {
+         "pin": "a",
+         "link": "clock",
+         "value": [
+          0.0
+         ]
+        },
+        {
+         "pin": "b",
+         "link": "wind",
+         "value": [
+          0.0
+         ]
+        }
+       ],
+       "settings": [
+        {
+         "name": "output",
+         "value": "vec4"
+        },
+        {
+         "name": "name",
+         "value": "Waves"
+        },
+        {
+         "name": "code",
+         "value": "// The lake's wind waves, their slopes summed (a: the time in seconds; b: x = slope scale, y = the wind's direction\n// in radians, z = the calm surface's roughness). A wave shorter than about five pixels fades out instead of\n// shimmering, and a share of the slope it took away roughens the surface instead (w): far water keeps a sheen and\n// still mirrors the valley, as a calm lake does. Gusts\n// drift over the lake in patches tens of metres across: the short ripples stand up under them and lie down between.\nvec2 p = i.world_position.xz;\nfloat footprint = max(length(dFdx(i.world_position)), length(dFdy(i.world_position))) + 1e-4;\nvec2 gust_at = p * 0.012 + a * vec2(0.021, 0.013);\nvec2 cell = floor(gust_at);\nvec2 f = gust_at - cell;\nf = f * f * (3.0 - 2.0 * f);\nfloat g00 = fract(sin(dot(cell, vec2(127.1, 311.7))) * 43758.5453);\nfloat g10 = fract(sin(dot(cell + vec2(1.0, 0.0), vec2(127.1, 311.7))) * 43758.5453);\nfloat g01 = fract(sin(dot(cell + vec2(0.0, 1.0), vec2(127.1, 311.7))) * 43758.5453);\nfloat g11 = fract(sin(dot(cell + vec2(1.0, 1.0), vec2(127.1, 311.7))) * 43758.5453);\nfloat gust = mix(mix(g00, g10, f.x), mix(g01, g11, f.x), f.y);\nfloat ruffle = mix(0.2, 1.0, smoothstep(0.3, 0.75, gust));\nvec2 slope = vec2_splat(0.0);\nfloat lost = 0.0;\nfloat base = 5.000;\nfor(int w = 0; w < 20; ++w)\n{\n\tfloat fw = float(w);\n\t// Each wave's direction about the wind and its length are scattered, so no two trains cross in a lattice; the\n\t// shorter they are, the wider they spread.\n\tfloat scatter_angle = fract(sin(fw * 12.9898 + 1.7) * 43758.5453) - 0.5;\n\tfloat scatter_length = fract(sin(fw * 78.233 + 4.1) * 43758.5453);\n\tfloat wavelength = base * (0.8 + 0.4 * scatter_length);\n\tfloat k = 6.2831853 / wavelength;\n\tfloat angle = b.y + scatter_angle * (2.0 + 1.6 * fw / 20.0);\n\tvec2 dir = vec2(cos(angle), sin(angle));\n\tfloat phase = k * dot(dir, p) - sqrt(9.81 * k + 7.3e-5 * k * k * k) * a + fract(fw * 0.618034) * 6.2831853;\n\t// The long swell is gentle; the ripples under a metre follow the gusts.\n\tfloat steepness = 0.024 * b.x * mix(0.5, 1.0, saturate(3.0 - wavelength)) * mix(1.0, ruffle, saturate(1.5 - wavelength));\n\tfloat keep = 1.0 - smoothstep(0.12, 0.3, footprint / wavelength);\n\tslope += dir * (steepness * cos(phase) * keep);\n\tlost += 0.15 * steepness * steepness * (1.0 - keep * keep);\n\tbase *= 0.800;\n}\nvec3 n = normalize(vec3(-slope.x, 1.0, -slope.y));\nvec3 tangent_normal = normalize(vec3(dot(n, i.tangent), dot(n, i.bitangent), dot(n, i.vertex_normal)));\nfloat calm = b.z * b.z;\nfloat alpha = sqrt(calm * calm + 2.0 * lost);\nreturn vec4(tangent_normal, sqrt(alpha));\n"
+        }
+       ]
+      },
+      {
+       "id": "waves_normal",
+       "type": "swizzle",
+       "position": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "inputs": [
+        {
+         "pin": "in",
+         "link": "waves",
+         "value": [
+          0.0
+         ]
+        }
+       ],
+       "settings": [
+        {
+         "name": "mask",
+         "value": "xyz"
+        }
+       ]
+      },
+      {
+       "id": "waves_roughness",
+       "type": "swizzle",
+       "position": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "inputs": [
+        {
+         "pin": "in",
+         "link": "waves",
+         "value": [
+          0.0
+         ]
+        }
+       ],
+       "settings": [
+        {
+         "name": "mask",
+         "value": "w"
+        }
+       ]
+      },
+      {
+       "id": "behind",
+       "type": "scene_texture",
+       "position": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "inputs": [],
+       "settings": [
+        {
+         "name": "source",
+         "value": "scene_depth"
+        }
+       ]
+      },
+      {
+       "id": "crossing",
+       "type": "custom",
+       "position": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "inputs": [
+        {
+         "pin": "a",
+         "link": "behind.r",
+         "value": [
+          0.0
+         ]
+        }
+       ],
+       "settings": [
+        {
+         "name": "output",
+         "value": "vec2"
+        },
+        {
+         "name": "name",
+         "value": "Water Path"
+        },
+        {
+         "name": "code",
+         "value": "// a: the depth of the opaque scene behind the pixel (Scene Texture, Scene Depth).\nvec3 to_surface = i.world_position - i.camera_position;\nvec3 view = to_surface / max(length(to_surface), 1e-4);\nfloat along = max(a - dot(to_surface, i.camera_direction), 0.0);\nfloat path = along / max(dot(view, i.camera_direction), 0.05);\nreturn vec2(path, path * max(-view.y, 0.0));\n"
+        }
+       ]
+      },
+      {
+       "id": "path",
+       "type": "swizzle",
+       "position": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "inputs": [
+        {
+         "pin": "in",
+         "link": "crossing",
+         "value": [
+          0.0
+         ]
+        }
+       ],
+       "settings": [
+        {
+         "name": "mask",
+         "value": "x"
+        }
+       ]
+      },
+      {
+       "id": "absorbed",
+       "type": "multiply",
+       "position": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "inputs": [
+        {
+         "pin": "a",
+         "link": "path",
+         "value": [
+          0.0
+         ]
+        },
+        {
+         "pin": "b",
+         "link": "",
+         "value": [
+          -0.2199999988079071
+         ]
+        }
+       ],
+       "settings": []
+      },
+      {
+       "id": "kept",
+       "type": "exp",
+       "position": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "inputs": [
+        {
+         "pin": "in",
+         "link": "absorbed",
+         "value": [
+          0.0
+         ]
+        }
+       ],
+       "settings": []
+      },
+      {
+       "id": "cover",
+       "type": "one_minus",
+       "position": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "inputs": [
+        {
+         "pin": "in",
+         "link": "kept",
+         "value": [
+          0.0
+         ]
+        }
+       ],
+       "settings": []
+      },
+      {
+       "id": "body",
+       "type": "vector3",
+       "position": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "inputs": [
+        {
+         "pin": "value",
+         "link": "",
+         "value": [
+          0.006000000052154064,
+          0.02800000086426735,
+          0.03400000184774399
+         ]
+        }
+       ],
+       "settings": []
+      }
+     ],
+     "comments": []
+    }
+   }
+  }
+ }
+}

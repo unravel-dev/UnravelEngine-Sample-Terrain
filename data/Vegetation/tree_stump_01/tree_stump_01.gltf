@@ -1,0 +1,160 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "trees_tools light tree builder"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "tree_stump_01",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0,
+     "mode": 4
+    }
+   ],
+   "name": "tree_stump_01"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "tree_stump_01",
+   "normalTexture": {
+    "index": 2
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  },
+  {
+   "source": 1,
+   "sampler": 0
+  },
+  {
+   "source": 2,
+   "sampler": 0
+  }
+ ],
+ "images": [
+  {
+   "name": "tree_stump_01_diff",
+   "uri": "textures/tree_stump_01_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "tree_stump_01_rough",
+   "uri": "textures/tree_stump_01_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "tree_stump_01_nor_gl",
+   "uri": "textures/tree_stump_01_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 2163,
+   "type": "VEC3",
+   "min": [
+    -0.7113845348358154,
+    0.0,
+    -0.7882548570632935
+   ],
+   "max": [
+    0.7127752304077148,
+    0.5664380788803101,
+    0.7932945489883423
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 2163,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 2163,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 9000,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 25956,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 25956,
+   "byteLength": 25956,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 51912,
+   "byteLength": 17304,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 69216,
+   "byteLength": 18000,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "tree_stump_01.bin",
+   "byteLength": 87216
+  }
+ ]
+}

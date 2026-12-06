@@ -1,0 +1,49 @@
+{
+ "size_m": 2048.0,
+ "samples": 2049,
+ "spacing": 1.0,
+ "height_min": -74.0,
+ "height_max": 726.0,
+ "lake_level": 0.0,
+ "layers": [
+  "Meadow",
+  "Alpine Grass",
+  "Grassy Rock",
+  "Dirt",
+  "Gravel",
+  "Shore Sand",
+  "Scree",
+  "Cliff",
+  "Snow"
+ ],
+ "height_range": [
+  -13.89669418334961,
+  609.8910522460938
+ ],
+ "plants": {
+  "trees": 5231,
+  "shrubs": 2931,
+  "rocks": 900,
+  "grass": 0
+ },
+ "far": {
+  "size_m": 8192.0,
+  "samples": 1025,
+  "spacing": 8.0,
+  "height_min": -134.0,
+  "height_max": 2566.0,
+  "origin": [
+   -3072.0,
+   -3072.0
+  ],
+  "layers": [
+   "Alpine Grass",
+   "Grassy Rock",
+   "Gravel",
+   "Scree",
+   "Cliff",
+   "Snow",
+   "Conifer Canopy"
+  ]
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "trees_tools light tree builder"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "stone_01",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0,
+     "mode": 4
+    }
+   ],
+   "name": "stone_01"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "stone_01",
+   "normalTexture": {
+    "index": 2
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  },
+  {
+   "source": 1,
+   "sampler": 0
+  },
+  {
+   "source": 2,
+   "sampler": 0
+  }
+ ],
+ "images": [
+  {
+   "name": "stone_01_diff",
+   "uri": "textures/stone_01_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "stone_01_rough",
+   "uri": "textures/stone_01_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "stone_01_nor_gl",
+   "uri": "textures/stone_01_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 341,
+   "type": "VEC3",
+   "min": [
+    -0.07259945571422577,
+    0.0,
+    -0.04288049787282944
+   ],
+   "max": [
+    0.07279131561517715,
+    0.07044550776481628,
+    0.04452815279364586
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 341,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 341,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 1500,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 4092,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4092,
+   "byteLength": 4092,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 8184,
+   "byteLength": 2728,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 10912,
+   "byteLength": 3000,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "stone_01.bin",
+   "byteLength": 13912
+  }
+ ]
+}

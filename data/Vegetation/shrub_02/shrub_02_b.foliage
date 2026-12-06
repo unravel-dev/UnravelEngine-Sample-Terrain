@@ -1,0 +1,48 @@
+{
+ "foliage_type": {
+  "mesh": {
+   "uid": "20f24ec6-d074-f941-9d2f-a7c0afec945a"
+  },
+  "materials": [],
+  "lod_screen_sizes": [],
+  "cull_screen_size": 0.007000000216066837,
+  "fade_width": 0.20000000298023225,
+  "max_distance": 260.0,
+  "casts_shadows": true,
+  "shadow_distance": 80.0,
+  "scale_range": {
+   "x": 0.699999988079071,
+   "y": 1.2000000476837159
+  },
+  "random_yaw": true,
+  "align_to_normal": 0.30000001192092898,
+  "sink": 0.0,
+  "base_radius": 0.0,
+  "min_spacing": 2.0,
+  "density": 4.0,
+  "max_slope": 45.0,
+  "use_impostor": false,
+  "impostor_screen_size": 0.05000000074505806,
+  "impostor_frames": 8,
+  "impostor_upper_half": true,
+  "impostor_frame_size": 128,
+  "impostor_color": {
+   "uid": "nil"
+  },
+  "impostor_normal": {
+   "uid": "nil"
+  },
+  "impostor_subsurface": {
+   "uid": "nil"
+  },
+  "impostor_source": 0,
+  "wind_bend": 0.44999998807907107,
+  "wind_flutter": 0.6000000238418579,
+  "wind_distance": 90.0,
+  "thinning_screen_size": 0.0,
+  "thinning_keep": 0.25,
+  "ground_blend": 0.0,
+  "base_shade": 0.0,
+  "canopy_occlusion": 0.5
+ }
+}

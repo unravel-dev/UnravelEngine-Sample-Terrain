@@ -1,0 +1,271 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "trees_tools light tree builder"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "pine_roots",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0,
+     "mode": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1,
+     "mode": 4
+    }
+   ],
+   "name": "pine_roots"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "pine_roots_a",
+   "normalTexture": {
+    "index": 2
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   }
+  },
+  {
+   "doubleSided": true,
+   "name": "pine_roots_b",
+   "normalTexture": {
+    "index": 5
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 3
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 4
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  },
+  {
+   "source": 1,
+   "sampler": 0
+  },
+  {
+   "source": 2,
+   "sampler": 0
+  },
+  {
+   "source": 3,
+   "sampler": 0
+  },
+  {
+   "source": 4,
+   "sampler": 0
+  },
+  {
+   "source": 5,
+   "sampler": 0
+  }
+ ],
+ "images": [
+  {
+   "name": "pine_roots_a_diff",
+   "uri": "textures/pine_roots_a_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "pine_roots_a_rough",
+   "uri": "textures/pine_roots_a_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "pine_roots_a_nor_gl",
+   "uri": "textures/pine_roots_a_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "pine_roots_b_diff",
+   "uri": "textures/pine_roots_b_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "pine_roots_b_rough",
+   "uri": "textures/pine_roots_b_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "pine_roots_b_nor_gl",
+   "uri": "textures/pine_roots_b_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 1200,
+   "type": "VEC3",
+   "min": [
+    -0.8460290431976318,
+    0.010182417929172516,
+    -0.462053507566452
+   ],
+   "max": [
+    0.8813320994377136,
+    0.14886024594306946,
+    0.3375537097454071
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 1200,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 1200,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 4797,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 1145,
+   "type": "VEC3",
+   "min": [
+    -0.8859771490097046,
+    0.0,
+    -0.492357462644577
+   ],
+   "max": [
+    0.7406018376350403,
+    0.14239132404327393,
+    0.49640586972236633
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 1145,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 1145,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 4797,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 14400,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 14400,
+   "byteLength": 14400,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 28800,
+   "byteLength": 9600,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 38400,
+   "byteLength": 9594,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 47996,
+   "byteLength": 13740,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 61736,
+   "byteLength": 13740,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 75476,
+   "byteLength": 9160,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 84636,
+   "byteLength": 9594,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "pine_roots.bin",
+   "byteLength": 94230
+  }
+ ]
+}

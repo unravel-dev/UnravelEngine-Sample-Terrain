@@ -1,0 +1,160 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "trees_tools light tree builder"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "bark_debris_01_a",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0,
+     "mode": 4
+    }
+   ],
+   "name": "bark_debris_01_a"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "bark_debris_01",
+   "normalTexture": {
+    "index": 2
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  },
+  {
+   "source": 1,
+   "sampler": 0
+  },
+  {
+   "source": 2,
+   "sampler": 0
+  }
+ ],
+ "images": [
+  {
+   "name": "bark_debris_01_diff",
+   "uri": "textures/bark_debris_01_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "bark_debris_01_rough",
+   "uri": "textures/bark_debris_01_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "bark_debris_01_nor_gl",
+   "uri": "textures/bark_debris_01_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 975,
+   "type": "VEC3",
+   "min": [
+    -0.09064090251922607,
+    0.0,
+    -0.19447946548461914
+   ],
+   "max": [
+    0.09218990802764893,
+    0.06325025856494904,
+    0.19551023840904236
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 975,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 975,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 2700,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 11700,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 11700,
+   "byteLength": 11700,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 23400,
+   "byteLength": 7800,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 31200,
+   "byteLength": 5400,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "bark_debris_01_a.bin",
+   "byteLength": 36600
+  }
+ ]
+}

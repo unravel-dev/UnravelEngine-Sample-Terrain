@@ -1,0 +1,128 @@
+/* The Highland Valley's HUD: a quiet card in the lower left, sized in dp so it reads the same on any screen. A phone
+   held sideways has about 380 dp of height: there the card becomes one strip along the bottom. */
+
+body
+{
+	font-family: "Inter";
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+}
+
+#panel
+{
+	position: absolute;
+	left: 28dp;
+	bottom: 28dp;
+	width: 470dp;
+	padding: 16dp 20dp 14dp 20dp;
+	background-color: rgba(10, 14, 16, 180);
+	border-left: 3dp #8fc0a0;
+	border-radius: 4dp;
+	pointer-events: auto;
+}
+
+#header
+{
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	margin-bottom: 8dp;
+}
+
+#brand
+{
+	font-size: 11dp;
+	letter-spacing: 2dp;
+	color: #8fc0a0;
+}
+
+#fps
+{
+	font-size: 11dp;
+	color: #a8b0ac;
+}
+
+#mode
+{
+	font-size: 15dp;
+	line-height: 20dp;
+	color: #eef2ef;
+	margin-bottom: 4dp;
+}
+
+#ground
+{
+	font-size: 13dp;
+	color: #c9d6cd;
+	margin-bottom: 10dp;
+}
+
+#controls
+{
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	gap: 6dp;
+	margin-bottom: 8dp;
+}
+
+button.nav
+{
+	display: block;
+	padding: 0dp 12dp;
+	height: 32dp;
+	line-height: 32dp;
+	text-align: center;
+	font-size: 14dp;
+	color: #eef2ef;
+	background-color: rgba(255, 255, 255, 22);
+	border-radius: 3dp;
+}
+
+button.nav:hover
+{
+	background-color: rgba(255, 255, 255, 44);
+}
+
+button.nav:active
+{
+	background-color: rgba(143, 192, 160, 90);
+}
+
+button.wide
+{
+	background-color: rgba(143, 192, 160, 60);
+}
+
+#result
+{
+	font-size: 13dp;
+	line-height: 18dp;
+	color: #f2e2b0;
+	margin-bottom: 6dp;
+}
+
+#keys
+{
+	font-size: 11dp;
+	color: #8a928e;
+}
+
+@media (max-height: 420dp)
+{
+	#panel
+	{
+		left: 0dp;
+		bottom: 0dp;
+		width: 100%;
+		padding: 8dp 14dp;
+		border-left: 0dp;
+		border-radius: 0dp;
+	}
+
+	#keys
+	{
+		display: none;
+	}
+}

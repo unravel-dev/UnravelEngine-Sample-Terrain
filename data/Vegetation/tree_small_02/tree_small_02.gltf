@@ -1,0 +1,423 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "trees_tools light tree builder"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "tree_small_02",
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0,
+     "mode": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1,
+     "mode": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 2,
+     "mode": 4
+    }
+   ],
+   "name": "tree_small_02"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "tree_small_02_branches",
+   "normalTexture": {
+    "extensions": {
+     "KHR_texture_transform": {
+      "offset": [
+       0,
+       0.40000009536743164
+      ],
+      "scale": [
+       3,
+       0.5999999046325684
+      ]
+     }
+    },
+    "index": 2
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        0.40000009536743164
+       ],
+       "scale": [
+        3,
+        0.5999999046325684
+       ]
+      }
+     },
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        0.40000009536743164
+       ],
+       "scale": [
+        3,
+        0.5999999046325684
+       ]
+      }
+     },
+     "index": 1
+    }
+   }
+  },
+  {
+   "doubleSided": true,
+   "name": "tree_small_02_trunk",
+   "normalTexture": {
+    "index": 5
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 3
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 4
+    }
+   }
+  },
+  {
+   "doubleSided": true,
+   "name": "tree_small_02_leaves",
+   "normalTexture": {
+    "index": 8
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 6
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 7
+    }
+   },
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5
+  }
+ ],
+ "textures": [
+  {
+   "source": 0,
+   "sampler": 0
+  },
+  {
+   "source": 1,
+   "sampler": 0
+  },
+  {
+   "source": 2,
+   "sampler": 0
+  },
+  {
+   "source": 3,
+   "sampler": 0
+  },
+  {
+   "source": 4,
+   "sampler": 0
+  },
+  {
+   "source": 5,
+   "sampler": 0
+  },
+  {
+   "source": 6,
+   "sampler": 0
+  },
+  {
+   "source": 7,
+   "sampler": 0
+  },
+  {
+   "source": 8,
+   "sampler": 0
+  }
+ ],
+ "images": [
+  {
+   "name": "tree_small_02_branch_diff",
+   "uri": "textures/tree_small_02_branch_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "tree_small_02_branch_rough",
+   "uri": "textures/tree_small_02_branch_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "tree_small_02_branch_nor_gl",
+   "uri": "textures/tree_small_02_branch_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "tree_small_02_diff",
+   "uri": "textures/tree_small_02_diff_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "tree_small_02_rough",
+   "uri": "textures/tree_small_02_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "tree_small_02_nor_gl",
+   "uri": "textures/tree_small_02_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "tree_small_02_leaves_diff",
+   "uri": "textures/tree_small_02_leaves_diff_1k.png",
+   "mimeType": "image/png"
+  },
+  {
+   "name": "tree_small_02_leaves_rough",
+   "uri": "textures/tree_small_02_leaves_arm_1k.jpg",
+   "mimeType": "image/jpeg"
+  },
+  {
+   "name": "tree_small_02_leaves_nor_gl",
+   "uri": "textures/tree_small_02_leaves_nor_gl_1k.jpg",
+   "mimeType": "image/jpeg"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 5062,
+   "type": "VEC3",
+   "min": [
+    -0.9329778552055359,
+    1.6494680643081665,
+    -1.2503026723861694
+   ],
+   "max": [
+    1.4080531597137451,
+    4.411576271057129,
+    2.8023581504821777
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 5062,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 5062,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 11106,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 1275,
+   "type": "VEC3",
+   "min": [
+    -0.751105546951294,
+    0.0,
+    -0.3797161877155304
+   ],
+   "max": [
+    0.9238830208778381,
+    3.686418294906616,
+    1.9242135286331177
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 1275,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 1275,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 5988,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 52188,
+   "type": "VEC3",
+   "min": [
+    -1.3138012886047363,
+    1.48325777053833,
+    -1.3753652572631836
+   ],
+   "max": [
+    1.6177287101745605,
+    4.566286563873291,
+    2.92411470413208
+   ]
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 52188,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 52188,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 78282,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 60744,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 60744,
+   "byteLength": 60744,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 121488,
+   "byteLength": 40496,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 161984,
+   "byteLength": 22212,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 184196,
+   "byteLength": 15300,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 199496,
+   "byteLength": 15300,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 214796,
+   "byteLength": 10200,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 224996,
+   "byteLength": 11976,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 236972,
+   "byteLength": 626256,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 863228,
+   "byteLength": 626256,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1489484,
+   "byteLength": 417504,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1906988,
+   "byteLength": 156564,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "tree_small_02.bin",
+   "byteLength": 2063552
+  }
+ ],
+ "extensionsUsed": [
+  "KHR_texture_transform"
+ ]
+}
